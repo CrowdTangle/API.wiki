@@ -14,3 +14,15 @@ x-api-key: your-api-key
 // as a query parameter 
 api.crowdtangle.com/posts?token=your-api-key
 ```
+
+
+#### Making a Request
+
+All requests to the CrowdTangle API are made via GET to `https://api.crowdtangle.com/`.
+
+Below are the available endpoints:
+
+[GET /posts](https://github.com/CrowdTangle/API/wiki/Posts)
+[GET /leaderboard](https://github.com/CrowdTangle/API/wiki/Leaderboard)
+[GET /links](https://github.com/CrowdTangle/API/wiki/Links)
+ 
