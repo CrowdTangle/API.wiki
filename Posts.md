@@ -23,6 +23,8 @@ minInteractions | `0` | `> 0` | If set, will exclude posts with total interactio
 
 #### Response
 
+The Response contains both a status code and a result. The status will always be 200 if there is no error. The result contains an array of [post objects](https://github.com/CrowdTangle/API/wiki/Post) and a [pagination object](https://github.com/CrowdTangle/API/wiki/Pagination) with URLs for both the next and previous page, if they exist. Below is an example response. 
+
 ```
 {
   "status": 200,
@@ -76,6 +78,7 @@ minInteractions | `0` | `> 0` | If set, will exclude posts with total interactio
       "nextPage": "https://api.crowdtangle.com/posts?filterBy=overperforming&endDate=2015-10-01%2021:00:00&timeframe=24%20HOUR&lists=2601,738&count=10&offset=10"
     }
   }
-}```
+}
+```
 
 ## GET /posts/:id
