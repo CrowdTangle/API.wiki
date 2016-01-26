@@ -6,3 +6,6 @@
 ### Resources
  - [account](https://github.com/CrowdTangle/API/wiki/Account)
  - [post](https://github.com/CrowdTangle/API/wiki/Post)
+
+### Additional Information
+ - [pagination](https://github.com/CrowdTangle/API/wiki/Pagination)
