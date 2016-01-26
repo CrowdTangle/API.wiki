@@ -82,3 +82,70 @@ The Response contains both a status code and a result. The status will always be
 ```
 
 ## GET /posts/:id
+
+Retrieves a specific post.
+
+#### Endpoint 
+
+`GET http://api.crowdtangle.com/posts/:id`
+
+Parameter | Description
+----------|-------------
+id | The id of the post
+
+
+#### Response
+
+The response contains a status code and a result. The result is a single [post object](https://github.com/CrowdTangle/API/wiki/Post).
+
+```
+{
+  "status": 200,
+  "result": {
+    "id": 472786150,
+    "platform": "Facebook",
+    "date": "2015-10-02 11:30:00",
+    "type": "link",
+    "caption": "nme.com",
+    "message": "20 years old today!",
+    "postUrl": "https://www.facebook.com/nmemagazine/posts/10154258744264167",
+    "subscriberCount": 585542,
+    "score": 77.27848101265823,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://fbexternal-a.akamaihd.net/safe_image.php?d=AQBl2CsmRUDDNxoB&w=130&h=130&url=https%3A%2F%2Fscontent-lhr3-1.xx.fbcdn.net%2Fhphotos-xap1%2Ft31.0-8%2Fs720x720%2F12132491_10154258743829167_7138886142957381988_o.jpg&cfs=1&sx=0&sy=0&sw=719&sh=719",
+        "height": 130,
+        "width": 130,
+        "full": "https://fbexternal-a.akamaihd.net/safe_image.php?d=AQB9AhLg6N8Lakea&url=https%3A%2F%2Fscontent-lhr3-1.xx.fbcdn.net%2Fhphotos-xap1%2Ft31.0-8%2Fs720x720%2F12132491_10154258743829167_7138886142957381988_o.jpg"
+      }
+    ],
+    "statistics": [
+      {
+        "name": "Likes",
+        "value": 5007
+      },
+      {
+        "name": "Shares",
+        "value": 950
+      },
+      {
+        "name": "Comments",
+        "value": 148
+      }
+    ],
+    "account": {
+      "id": 15639,
+      "name": "NME Magazine",
+      "handle": "nmemagazine",
+      "profileImage": "https://scontent.xx.fbcdn.net/hprofile-xpf1/v/t1.0-1/c0.0.50.50/p50x50/12049161_10154255791199167_8991520599562222810_n.jpg?oh=cc0e6544dd75c584a71fd3a2c7be3377&oe=569B9981",
+      "subscriberCount": 585542,
+      "url": "//www.facebook.com/9577714166",
+      "verified": true
+    }
+  }
+}
+``` 
+
+
+
