@@ -1,3 +1,7 @@
+### Endpoints
 - [posts](https://github.com/CrowdTangle/API/wiki/Posts)
-- [leaderboard] (https://github.com/CrowdTangle/API/wiki/Leaderboard)
-- [links] (https://github.com/CrowdTangle/API/wiki/Links)
+- [leaderboard](https://github.com/CrowdTangle/API/wiki/Leaderboard)
+- [links](https://github.com/CrowdTangle/API/wiki/Links)
+
+### Resources
+ - [account](https://github.com/CrowdTangle/API/wiki/Account)
