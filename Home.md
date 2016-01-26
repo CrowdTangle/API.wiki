@@ -8,6 +8,9 @@ The CrowdTangle API expects the API key to be included either as a custom header
 
 E.g.,
 ```
+// as a custom header
 x-api-key: your-api-key
+
+// as a query parameter 
 api.crowdtangle.com/posts?token=your-api-key
 ```
