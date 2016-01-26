@@ -13,7 +13,7 @@ curl "http://api.crowdtangle.com/posts"
   -H "x-api-key: your-api-key"
 
 // as a query parameter 
-curl "api.crowdtangle.com/posts?token=your-api-key"
+curl "https://api.crowdtangle.com/posts?token=your-api-key"
 ```
 
 
