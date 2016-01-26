@@ -4,7 +4,7 @@ Property | type | description
 ---------|------|-------------
 id | int | the unique identifier of the post in the CrowdTangle system. This id is specific to CrowdTangle, not the platform from which the post originated.
 platform | string | the platform on which the post was posted. E.g., Facebook, Twitter, Reddit, etc.
-date | date ("yyyy-mm-dd H:i:s") | The date and time the post was published.
+date | date ("yyyy&#8209;mm&#8209;dd&nbsp;H:i:s") | The date and time the post was published.
 caption | text | The caption to a photo, if available. 
 message | text | The user submitted text on a post. 
 postUrl | string | The url to access the post.
