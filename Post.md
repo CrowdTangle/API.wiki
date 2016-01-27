@@ -23,6 +23,8 @@ Property | Type | Description
 name     | string | The name of the metric. E.g., likeCount, commentCount, shareCount.
 value | number | The value of the metric. 
 
+Full metric list by platform:
+
 Platform | Metrics
 ---------|------
 Facebook | `likeCount`, `commentCount`, `shareCount`
