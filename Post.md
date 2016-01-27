@@ -11,10 +11,19 @@ message | text | The user submitted text on a post.
 postUrl | string | The url to access the post.
 subscriberCount | int | The number of subscriber the account had *when the post was published*. This is in contrast to the subscriberCount found on the [account](https://github.com/CrowdTangle/API/wiki/Account), which represents the current number of subscribers an account has.
 score | double | The score of a post as measured by the request. I.e. it will represent the overperforming score if the request `filterBy` specifies `overperforming`, the interaction rate if the request specifies `interaction_rate`, etc.
-media | Array of [media](#media) | An array of available media. The media object contains a type (photo, video) and a URL. Additionally, it will contain any metadata (if available) including height, width, full (the full size photo or video).
+media | Array of [media](#media) | An array of available media for the post.
 statistics | Array of [statistics](#statistics) | An array of performance metrics associated with the post. Each metric will contain a `name` property and a `value` property. These metrics differ by `platform`. For instance, Facebook will include, "likes," "comments," and "shares" while twitter includes, "likes" and "retweets."
-account | object | see [account](https://github.com/CrowdTangle/API/wiki/Account).
+account | [Account](https://github.com/CrowdTangle/API/wiki/Account) | see [account](https://github.com/CrowdTangle/API/wiki/Account).
 
 ### <a name="statistics"></a> Statistics
 
 ### <a name="media"></a> Media
+The media object represents a piece of media (e.g., video, photo) for a post. It contains the type, source and any additional metadata.
+
+Property | Type | Description
+---------|------|-------------
+Type     | enum (photo or video) | The type of the media.
+url | string | the source of the media.
+Height | int | The height.
+Width | int | The width.
+full | string | The source of the full-sized version of the media. 
