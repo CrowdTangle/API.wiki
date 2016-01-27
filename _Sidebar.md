@@ -3,7 +3,7 @@
 - [leaderboard](https://github.com/CrowdTangle/API/wiki/Leaderboard)
 - [links](https://github.com/CrowdTangle/API/wiki/Links)
 
-### Resources
+### Objects
  - [account](https://github.com/CrowdTangle/API/wiki/Account)
  - [post](https://github.com/CrowdTangle/API/wiki/Post)
 
