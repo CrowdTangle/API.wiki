@@ -25,12 +25,12 @@ value | number | The value of the metric.
 
 Platform | Metrics
 ---------|------
-Facebook | likeCount, commentCount, shareCount
-Twitter | favoriteCount, retweetCount
-Instagram | favoriteCount, commentCount
-Vine | likeCount, commentCount, loopCount, repostCount
-Reddit | upCount, commentCount
-Youtube | viewCount, likeCount, commentCount
+Facebook | `likeCount`, `commentCount`, `shareCount`
+Twitter | `favoriteCount`, `retweetCount`
+Instagram | `favoriteCount`, `commentCount`
+Vine | `likeCount`, `commentCount`, `loopCount`, `repostCount`
+Reddit | `upCount`, `commentCount`
+Youtube | `viewCount`, `likeCount`, `commentCount`
 
 ### <a name="media"></a> Media
 The media object represents a piece of media (e.g., video, photo) for a post. It contains the type, source and any additional metadata.
