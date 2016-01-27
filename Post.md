@@ -16,7 +16,7 @@ statistics | Array of [statistics](#statistics) | An array of performance metric
 account | [Account](https://github.com/CrowdTangle/API/wiki/Account) | see [account](https://github.com/CrowdTangle/API/wiki/Account).
 
 ### <a name="statistics"></a> Statistics
-Each metric will contain a `name` property and a `value` property. These metrics differ by `platform`. For instance, Facebook will include, "likes," "comments," and "shares" while twitter includes, "likes" and "retweets."
+Metrics for a post. These differ by `platform`. For instance, Facebook will include, "likeCount," "commentCount," and "shareCount" while twitter includes, "likeCount" and "retweetCount."
 
 
 Property | Type | Description
