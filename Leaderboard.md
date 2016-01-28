@@ -1,1 +1,1 @@
-# Leaderboard
+## GET /leaderboard
