@@ -15,4 +15,4 @@ platforms | null (i.e., all platforms) | The platforms from which to retrieve li
 
 #### Response
 
-This returns the same response as [/posts](https://github.com/CrowdTangle/API/wiki/Posts)
+This returns the same response as [/posts](https://github.com/CrowdTangle/API/wiki/Posts).
