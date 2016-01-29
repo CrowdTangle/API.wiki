@@ -13,7 +13,7 @@ subscribersData | [SubscriberData](https://github.com/CrowdTangle/API/wiki/Accou
 
 ### <a name="StatisticSet"></a>StatisticSet
 
-Aggregate data for the account in question. Includes basic metrics (likeCount, commentCount, shareCount) as well as some additional metrics. Some of these metrics are platform specific. See [Post#statistics](https://github.com/CrowdTangle/API/wiki/Post) for the by-platform breakdown.
+Aggregate data for the account in question. Includes basic metrics (likeCount, commentCount, shareCount) as well as some additional metrics. Some of these metrics are platform specific. See [Post#statistics](https://github.com/CrowdTangle/API/wiki/Post#statistics) for the by-platform breakdown.
 
 Property | Type | Description
 ---------|------|--------------
