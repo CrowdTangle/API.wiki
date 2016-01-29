@@ -11,6 +11,8 @@ code | int | The CrowdTangle error code. See [CrowdTangle Error Codes](https://g
 message | string | A user message describing the error.
 url | string | A url for more information, if available. 
 
+For example:
+
 ```
 {
   "status": 401,
