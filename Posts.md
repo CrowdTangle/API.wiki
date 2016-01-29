@@ -124,6 +124,8 @@ Retrieves a specific post.
 
 `GET http://api.crowdtangle.com/posts/:id`
 
+#### Parameters
+
 Parameter | Description
 ----------|-------------
 id | The id of the post
