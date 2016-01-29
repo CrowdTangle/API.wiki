@@ -1,6 +1,8 @@
 ### Post
 A post object represents a single post from any of the supported platforms (e.g., Facebook, Twitter). All posts also contain an [account object](https://github.com/CrowdTangle/API/wiki/Account). Below are the properties of a post.
 
+#### Properties
+
 Property | Type | Description 
 ---------|------|-------------
 id | int | the unique identifier of the post in the CrowdTangle system. This id is specific to CrowdTangle, not the platform from which the post originated.
@@ -19,6 +21,8 @@ account | [Account](https://github.com/CrowdTangle/API/wiki/Account) | see [acco
 ### <a name="statistics"></a> Statistics
 Metrics for a post. These differ by `platform`. For instance, Facebook will include, "likeCount," "commentCount," and "shareCount" while twitter includes "likeCount" and "retweetCount." The full list is below. 
 
+#### Properties
+
 Property | platforms
 ---------|-------------
 likeCount | Facebook, Twitter, Vine, Youtube
@@ -33,6 +37,8 @@ viewCount | Youtube
 
 ### <a name="media"></a> Media
 The media object represents a piece of media (e.g., video, photo) for a post. It contains the type, source and any additional metadata.
+
+#### Properties
 
 Property | Type | Description
 ---------|------|-------------
