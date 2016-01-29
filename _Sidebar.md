@@ -1,4 +1,4 @@
--[Getting Started](https://github.com/CrowdTangle/API/wiki/home)
+- [Getting Started](https://github.com/CrowdTangle/API/wiki/home)
 
 ### Endpoints
 - [/posts](https://github.com/CrowdTangle/API/wiki/Posts)
