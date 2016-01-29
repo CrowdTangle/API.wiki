@@ -2,6 +2,8 @@
 
 An Account Object represents a page, account or user on a given platform.
 
+#### Properties
+
 Property | Type | Descriptions
 ---------|------|-------------
 id | int | the unique identifier of the account in the CrowdTangle system. This id is specific to CrowdTangle, not the platform on which the account exists. 
