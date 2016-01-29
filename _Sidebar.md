@@ -1,3 +1,5 @@
+####[Getting Started](https://github.com/CrowdTangle/API/wiki/home)
+
 ### Endpoints
 - [/posts](https://github.com/CrowdTangle/API/wiki/Posts)
 - [/leaderboard](https://github.com/CrowdTangle/API/wiki/Leaderboard)
