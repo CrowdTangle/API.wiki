@@ -15,4 +15,4 @@ platforms | null (i.e., all platforms) | Facebook, Twitter, Instagram, Youtube, 
 
 #### Response
 
-This returns the same response as [/posts](https://github.com/CrowdTangle/API/wiki/Posts).
+This returns the same response as [/posts](https://github.com/CrowdTangle/API/wiki/Posts). There is no option for pagination on a links request. 
