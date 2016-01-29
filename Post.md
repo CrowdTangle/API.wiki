@@ -16,23 +16,19 @@ statistics | Array of [statistics](#statistics) | An array of performance metric
 account | [Account](https://github.com/CrowdTangle/API/wiki/Account) | see [account](https://github.com/CrowdTangle/API/wiki/Account).
 
 ### <a name="statistics"></a> Statistics
-Metrics for a post. These differ by `platform`. For instance, Facebook will include, "likeCount," "commentCount," and "shareCount" while twitter includes, "likeCount" and "retweetCount." The full list is below. 
+Metrics for a post. These differ by `platform`. For instance, Facebook will include, "likeCount," "commentCount," and "shareCount" while twitter includes "likeCount" and "retweetCount." The full list is below. 
 
-Property | Type | Description
----------|------|-------------
-name     | string | The name of the metric. E.g., likeCount, commentCount, shareCount.
-value | number | The value of the metric. 
-
-Full metric list by platform:
-
-Platform | Metrics
----------|------
-Facebook | `likeCount`, `commentCount`, `shareCount`
-Twitter | `favoriteCount`, `retweetCount`
-Instagram | `favoriteCount`, `commentCount`
-Vine | `likeCount`, `commentCount`, `loopCount`, `repostCount`
-Reddit | `upCount`, `commentCount`
-Youtube | `viewCount`, `likeCount`, `commentCount`
+Property | platforms
+---------|-------------
+likeCount | Facebook, Twitter, Vine, Youtube
+commentCount | Facebook, Instagram, Vine, Reddit, Youtube 
+shareCount | Facebook
+retweetCount | Twitter
+favoriteCount | Instagram
+loopCount | Vine
+repostCount | Vine
+upCount | Reddit
+viewCount | Youtube
 
 ### <a name="media"></a> Media
 The media object represents a piece of media (e.g., video, photo) for a post. It contains the type, source and any additional metadata.
