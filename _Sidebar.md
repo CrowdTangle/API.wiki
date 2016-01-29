@@ -11,3 +11,4 @@
 ### Additional Information
  - [pagination](https://github.com/CrowdTangle/API/wiki/Pagination)
  - [errors](https://github.com/CrowdTangle/API/wiki/Errors)
+ - [formats](https://github.com/CrowdTangle/API/wiki/Formats)
