@@ -17,7 +17,7 @@ startDate | One day earlier than `endDate` | - | The startDate of the leaderboar
 count | `50` | `1-100` | The number of [AccountStatistics](https://github.com/CrowdTangle/API/wiki/AccountStatistics) to return.
 offset | `0` | `> 0` | The number of rows to offset (generally used for pagination). Pagination links will also be provided in the response.
 sort | totalInteractions | `totalInteractions`, `interactionRate` | The method by which the accountStatistics are sorted. 
-order | asc | `asc` or `desc` | the order of the sort.
+order | desc | `asc` or `desc` | the order of the sort.
 
 #### Response
 
