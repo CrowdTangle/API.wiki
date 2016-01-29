@@ -12,7 +12,7 @@ postUrl | string | The url to access the post.
 subscriberCount | int | The number of subscriber the account had *when the post was published*. This is in contrast to the subscriberCount found on the [account](https://github.com/CrowdTangle/API/wiki/Account), which represents the current number of subscribers an account has.
 score | double | The score of a post as measured by the request. I.e. it will represent the overperforming score if the request `filterBy` specifies `overperforming`, the interaction rate if the request specifies `interaction_rate`, etc.
 media | Array of [media](#media) | An array of available media for the post.
-statistics | Array of [statistics](#statistics) | An array of performance metrics associated with the post. 
+statistics | [Statistics](#statistics) | Performance metrics associated with the post. 
 account | [Account](https://github.com/CrowdTangle/API/wiki/Account) | see [account](https://github.com/CrowdTangle/API/wiki/Account).
 
 ### <a name="statistics"></a> Statistics
