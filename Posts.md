@@ -29,53 +29,42 @@ The Response contains both a status code and a result. The status will always be
 {
   "status": 200,
   "result": {
-    "posts": [
+    "id": 16009,
+    "platform": "Facebook",
+    "date": "2016-01-29 01:10:44",
+    "type": "native_video",
+    "message": "Draymond Green held back tears after All-Star selection to avoid becoming a meme.",
+    "postUrl": "https://www.facebook.com/bleacherreport/posts/10153775528596006",
+    "subscriberCount": 4186549,
+    "score": 0,
+    "media": [
       {
-        "id": 11137,
-        "platform": "Facebook",
-        "date": "2015-10-01 02:30:00",
-        "type": "link",
-        "caption": "azcardinals.com",
-        "message": "#AZCardinals Notes: Mike Iupati would help against menacing front; a pick party for the secondary; Ellington progressing. #STLvsAZ",
-        "postUrl": "https://www.facebook.com/arizonacardinals/posts/10153632012232298",
-        "subscriberCount": 1166650,
-        "score": 1.0606973740852346,
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://external.xx.fbcdn.net/safe_image.php?d=AQBsqAtnIABVJ42Z&w=130&h=130&url=http%3A%2F%2Fwww.azcardinals.com%2Fassets%2Fimages%2Fimported%2FARI%2Fphotos%2Farticle%2FMainSeptember2015%2FOLineNotesMAIN.jpg&cfs=1",
-            "height": 130,
-            "width": 130,
-            "full": "https://external.xx.fbcdn.net/safe_image.php?d=AQBRXH06R764hmIz&url=http%3A%2F%2Fwww.azcardinals.com%2Fassets%2Fimages%2Fimported%2FARI%2Fphotos%2Farticle%2FMainSeptember2015%2FOLineNotesMAIN.jpg"
-          }
-        ],
-        "statistics": [
-          {
-            "name": "Likes",
-            "value": 1612
-          },
-          {
-            "name": "Shares",
-            "value": 57
-          },
-          {
-            "name": "Comments",
-            "value": 23
-          }
-        ],
-        "account": {
-          "id": 39212,
-          "name": "Arizona Cardinals",
-          "handle": "arizonacardinals",
-          "profileImage": "https://fbcdn-profile-a.akamaihd.net/hprofile-ak-xaf1/v/t1.0-1/p50x50/1011133_10151649934247298_362470944_n.png?oh=263ab9914c41361b871748b44c96c36c&oe=563CE7C2&__gda__=1451133135_80ebb6dd6ae13868fd63d6a68caf08a0",
-          "subscriberCount": 1166650,
-          "url": "//www.facebook.com/102042542297",
-          "verified": true
-        }
+        "type": "video",
+        "url": "https://video.xx.fbcdn.net/hvideo-xpf1/v/t42.1790-2/12658204_463476057177261_45368231_n.mp4?efg=eyJ2ZW5jb2RlX3RhZyI6InN2ZV9zZCJ9&rl=300&vabr=112&oh=36913a6df17d0b4bb4dc32ab5ca29a1c&oe=56AE8052",
+        "height": 0,
+        "width": 0
+      },
+      {
+        "type": "photo",
+        "url": "https://scontent.xx.fbcdn.net/hvthumb-xfp1/v/t15.0-10/12474672_422368541305382_1291183026_n.jpg?oh=af55060eff755aa500dca861bc8c3f08&oe=57347C27",
+        "height": 360,
+        "width": 640,
+        "full": "https://scontent.xx.fbcdn.net/hvthumb-xfp1/v/t15.0-10/12474672_422368541305382_1291183026_n.jpg?oh=af55060eff755aa500dca861bc8c3f08&oe=57347C27"
       }
     ],
-    "pagination": {
-      "nextPage": "https://api.crowdtangle.com/posts?filterBy=overperforming&endDate=2015-10-01%2021:00:00&timeframe=24%20HOUR&lists=2601,738&count=10&offset=10"
+    "statistics": {
+      "likeCount": 4577,
+      "shareCount": 382,
+      "commentCount": 140
+    },
+    "account": {
+      "id": 41,
+      "name": "Bleacher Report",
+      "handle": "bleacherreport",
+      "profileImage": "https://scontent.xx.fbcdn.net/hprofile-xfa1/v/t1.0-1/p50x50/1901742_10151938867086006_1282841025_n.png?oh=ac588e97433879fa491df58bcc097934&oe=573EC6C1",
+      "subscriberCount": 4186549,
+      "url": "//www.facebook.com/7331091005",
+      "verified": true
     }
   }
 }
