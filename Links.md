@@ -1,3 +1,18 @@
 ## GET /links
 
-Retrieve a set of posts matching a certain link. Used to see who shared a link. 
+Retrieve a set of posts matching a certain link. This will return up to 100 posts. 
+
+#### Endpoint 
+
+`GET http://api.crowdtangle.com/links`
+
+#### Parameters
+
+Parameter | Default | Options | Description 
+----------|---------|---------|-------------
+link | null | - | The link to query by
+platforms | null (i.e., all platforms) | The platforms from which to retrieve links.
+
+#### Response
+
+This returns the same response as [/posts](https://github.com/CrowdTangle/API/wiki/Posts)
