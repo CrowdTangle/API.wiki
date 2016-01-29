@@ -6,6 +6,7 @@
 ### Objects
  - [account](https://github.com/CrowdTangle/API/wiki/Account)
  - [post](https://github.com/CrowdTangle/API/wiki/Post)
+ - [accountStatistics](https://github.com/CrowdTangle/API/wiki/AccountStatistics)
 
 ### Additional Information
  - [pagination](https://github.com/CrowdTangle/API/wiki/Pagination)
