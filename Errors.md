@@ -7,7 +7,7 @@ Every error returned by the CrowdTangle API will assume a standard format. The A
 Property | Type | Description
 ---------|------|-------------
 status | int | The HTTP status code.
-code | int | The CrowdTangle error code. See [CrowdTangle Error Codes](https://github.com/CrowdTangle/API/wiki/Errors##errorcodes).
+code | int | The CrowdTangle error code. See [CrowdTangle Error Codes](https://github.com/CrowdTangle/API/wiki/Errors#errorcodes).
 message | string | A user message describing the error.
 url | string | A url for more information, if available. 
 
