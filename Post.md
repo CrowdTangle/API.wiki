@@ -29,7 +29,7 @@ Property | Type | Description
 actual | Map<String, Long> | A set of key-value pairs representing the actual metrics of the post
 expected | Map<String, Long> | A set of key-values pairs representing the metrics CrowdTangle expected a post like this to accrue.
 
-#### Properties
+##### Possible Metrics
 
 Property | platforms
 ---------|-------------
