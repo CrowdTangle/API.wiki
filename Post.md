@@ -26,7 +26,7 @@ Two sets of metrics for a post: actual and expected. The actual represents the a
 
 Property | Type | Description
 ---------|------|-------------
-actual | Map&lt;String,&nbsp;Long&gt; | A set of key-value pairs representing the actual metrics of the post/
+actual | Map&lt;String,&nbsp;Long&gt; | A set of key-value pairs representing the actual metrics of the post.
 expected | Map&lt;String,&nbsp;Long&gt; | A set of key-values pairs representing the metrics CrowdTangle expected a post like this to accrue.
 
 ##### Possible Metrics
