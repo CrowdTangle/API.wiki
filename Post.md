@@ -19,7 +19,7 @@ media | Array of [media](#media) | An array of available media for the post.
 statistics | [Statistics](#statistics) | Performance metrics associated with the post. 
 account | [Account](https://github.com/CrowdTangle/API/wiki/Account) | see [account](https://github.com/CrowdTangle/API/wiki/Account).
 
-### <a name="statistics"></a> Statistics
+### <a name="statistics"></a>Statistics
 Two sets of metrics for a post: actual and expected. The actual represents the actual metrics of the post. For instance, likeCount or commentCount. The expected represents the expected metric given that post's benchmark, as calculated by crowdTangle. These metrics differ by `platform`. For instance, Facebook will include, "likeCount," "commentCount," and "shareCount" while twitter includes "likeCount" and "retweetCount." The full list is below. 
 
 #### Properties
