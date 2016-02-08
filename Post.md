@@ -20,7 +20,14 @@ statistics | [Statistics](#statistics) | Performance metrics associated with the
 account | [Account](https://github.com/CrowdTangle/API/wiki/Account) | see [account](https://github.com/CrowdTangle/API/wiki/Account).
 
 ### <a name="statistics"></a> Statistics
-Metrics for a post. These differ by `platform`. For instance, Facebook will include, "likeCount," "commentCount," and "shareCount" while twitter includes "likeCount" and "retweetCount." The full list is below. 
+Two sets of metrics for a post: actual and expected. The actual represents the actual metrics of the post. For instance, likeCount or commentCount. The expected represents the expected metric given that post's benchmark, as calculated by crowdTangle. These metrics differ by `platform`. For instance, Facebook will include, "likeCount," "commentCount," and "shareCount" while twitter includes "likeCount" and "retweetCount." The full list is below. 
+
+#### Properties
+
+Property | Type | Description
+---------|------|-------------
+actual | Map<String, Long> | A set of key-value pairs representing the actual metrics of the post
+expected | Map<String, Long> | A set of key-values pairs representing the metrics CrowdTangle expected a post like this to accrue.
 
 #### Properties
 
