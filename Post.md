@@ -43,7 +43,7 @@ repostCount | Vine
 upCount | Reddit
 viewCount | Youtube
 
-### <a name="media"></a> Media
+### <a name="media"></a>Media
 The media object represents a piece of media (e.g., video, photo) for a post. It contains the type, source and any additional metadata.
 
 #### Properties
