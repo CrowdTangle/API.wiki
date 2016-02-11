@@ -1,6 +1,6 @@
 ### Getting Started
 
-Welcome to the CrowdTangle API! You can use the CrowdTangle API to access posts, the leaderboard and the link-checker. The CrowdTangle API is currently in a private beta. Please contact your CrowdTangle representative for access. If you have access to the API, you can locate your API key via your dashboard under settings > API Access.
+Welcome to the CrowdTangle API! You can use the CrowdTangle API to access posts, the leaderboard and the link-checker. The CrowdTangle API is currently in a private beta. Please contact your CrowdTangle representative for access. If you have access to the API, you can locate your API token via your dashboard under settings > API Access.
 
 #### Authentication 
 
@@ -9,10 +9,10 @@ The CrowdTangle API expects the API key to be included either as a custom header
 ```
 // as a custom header
 curl "http://api.crowdtangle.com/posts"
-  -H "x-api-key: your-api-key"
+  -H "x-api-token: your-api-token"
 
 // as a query parameter 
-curl "https://api.crowdtangle.com/posts?token=your-api-key"
+curl "https://api.crowdtangle.com/posts?token=your-api-token"
 ```
 
 
