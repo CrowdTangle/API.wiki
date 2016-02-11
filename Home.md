@@ -1,6 +1,6 @@
 ### Getting Started
 
-Welcome to the CrowdTangle API! You can use the CrowdTangle API to access posts, the leaderboard and the link-checker. The CrowdTangle API is currently in a private-beta. Please contact your CrowdTangle representative for access. If you have access to the API, you can locate your API key via your dashboard under settings > API Access.
+Welcome to the CrowdTangle API! You can use the CrowdTangle API to access posts, the leaderboard and the link-checker. The CrowdTangle API is currently in a private beta. Please contact your CrowdTangle representative for access. If you have access to the API, you can locate your API key via your dashboard under settings > API Access.
 
 #### Authentication 
 
@@ -26,5 +26,5 @@ Below are the available endpoints:
 ##### [GET /leaderboard](https://github.com/CrowdTangle/API/wiki/Leaderboard)
 ##### [GET /links](https://github.com/CrowdTangle/API/wiki/Links)
 
-happy coding!
+Happy coding!
  
