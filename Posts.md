@@ -18,7 +18,7 @@ offset | `0` | `> 0` | The number of posts to offset (generally used for paginat
 searchTerm | `null` | Any string | Returns only posts that match this search term. Terms AND automatically. Separate with commas for OR, use quotes for phrases. E.g. CrowdTangle API -> AND. CrowdTangle, API -> OR. "CrowdTangle API" -> AND in that exact order.
 sortBy | `overperforming` | `date`, `interaction_rate`, `overperforming`, `total_interactions`, `underperforming` | The method by which to filter and order posts.
 startDate | `null`| - | The earliest date at which a post could be posted. Timezone is UTC. Format is “yyyy-mm-dd” or “yyyy-mm-ddThh:mm:ss”. This must be before endDate. Timeframe and startDate are mutually exclusive. If both are passed, startDate will be preferred.
-timeframe | `6 HOUR` | Any valid SQL interval (No, we don't pass it through to our DB. Don't be silly) | The interval of time to consider from the endDate. Timeframe and startDate are mutually exclusive. If both are passed, startDate will be preferred.
+timeframe | `6 HOUR` | Any valid SQL interval (No, we don't pass it through to our database. Don't be silly) | The interval of time to consider from the endDate. Timeframe and startDate are mutually exclusive. If both are passed, startDate will be preferred.
 types | `null` (all) | `link`, `native_video`, `photo`, `status`, `tweet`, `video`, `vine`, `youtube` | The types of post to include. These can be separated by commas to include multiple types.
 
 #### Response
