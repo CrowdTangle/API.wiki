@@ -33,13 +33,13 @@ expected | Map&lt;String,&nbsp;Long&gt; | A set of key-values pairs representing
 
 Property | platforms
 ---------|-------------
-likeCount | Facebook, Twitter, Vine, Youtube
 commentCount | Facebook, Instagram, Reddit, Vine, Youtube 
-shareCount | Facebook
-retweetCount | Twitter
 favoriteCount | Instagram
+likeCount | Facebook, Twitter, Vine, Youtube
 loopCount | Vine
 repostCount | Vine
+retweetCount | Twitter
+shareCount | Facebook
 upCount | Reddit
 viewCount | Youtube
 
@@ -50,8 +50,8 @@ The media object represents a piece of media (e.g., video, photo) for a post. It
 
 Property | Type | Description
 ---------|------|-------------
+full | string | The source of the full-sized version of the media. 
+height | int | The height of the media.
 type     | enum (photo or video) | The type of the media.
 url | string | The source of the media.
-height | int | The height.
-width | int | The width.
-full | string | The source of the full-sized version of the media. 
+width | int | The width of the media.
