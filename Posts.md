@@ -128,7 +128,7 @@ Retrieves a specific post.
 
 Parameter | Description
 ----------|-------------
-id | The id of the post
+id | The ID of the post
 
 
 #### Response
