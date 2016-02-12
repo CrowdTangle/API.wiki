@@ -12,14 +12,14 @@ Parameter | Default | Options | Description
 ----------|---------|---------|-------------
 count | `10` | `1-100` | The number of posts to return.
 endDate | now | - | The latest date at which a post could be posted. Timezone is UTC. Format is “yyyy-mm-dd” or “yyyy-mm-dd H:i:s”.
-filterBy | `overperforming` | `date`, `interaction_rate`, `overperforming`, `total_interactions`, `underperforming` | The method by which to filter and order posts.
-lists | null (i.e. the entire dashboard) | - | The ids of lists or saved searches to retrieve.
+listIds | null (i.e. the entire dashboard) | - | The ids of lists or saved searches to retrieve. These can be separated by commas to include multiple lists.
 minInteractions | `0` | `> 0` | If set, will exclude posts with total interactions below this threshold.
 offset | `0` | `> 0` | The number of posts to offset (generally used for pagination). Pagination links will also be provided in the response.
-postTypes | `null` (all) | `link`, `native_video`, `photo`, `status`, `tweet`, `video`, `vine`, `youtube` | The types of post to include. These can be separated by commas to include multiple postTypes.
 searchTerm | `null` | Any string | Returns only posts that match this search term.
-startDate | `null`| - | The earliest date at which a post could be posted. Timezone is UTC. Format is “yyyy-mm-dd” or “yyyy-mm-dd H:i:s”. This must be before endDate.
+sortBy | `overperforming` | `date`, `interaction_rate`, `overperforming`, `total_interactions`, `underperforming` | The method by which to filter and order posts.
+startDate | `null`| - | The earliest date at which a post could be posted. Timezone is UTC. Format is “yyyy-mm-dd” or “yyyy-mm-dd H:i:s”. This must be before endDate. Timeframe and startDate are mutually exclusive. If both are passed, startDate will be preferred.
 timeframe | `6 HOUR` | Any valid SQL interval | The interval of time to consider from the endDate. Timeframe and startDate are mutually exclusive. If both are passed, startDate will be preferred.
+types | `null` (all) | `link`, `native_video`, `photo`, `status`, `tweet`, `video`, `vine`, `youtube` | The types of post to include. These can be separated by commas to include multiple postTypes.
 
 #### Response
 
@@ -133,7 +133,7 @@ id | The id of the post
 
 #### Response
 
-The response contains a status code and a result. The result is a single [post object](https://github.com/CrowdTangle/API/wiki/Post).
+The response contains a status code and a result. The result is an array of posts containing a single [post]  https://github.com/CrowdTangle/API/wiki/Post).
 
 ```
 {
