@@ -4,7 +4,7 @@ Welcome to the CrowdTangle API! You can use the CrowdTangle API to access posts,
 
 #### Authentication 
 
-The CrowdTangle API expects the API key to be included either as a custom header with the name `x-api-key` or as a `token` query parameter.
+The CrowdTangle API expects the API token to be included either as a custom header with the name `x-api-token` or as a `token` query parameter.
 
 ```
 // as a custom header
