@@ -1,6 +1,6 @@
 ### Account
 
-An Account Object represents a page, account or user on a given platform. See examples in [post](https://github.com/CrowdTangle/API/wiki/Post).
+An Account Object represents a page, account or user on a given platform. See examples in [/posts](https://github.com/CrowdTangle/API/wiki/Posts).
 
 #### Properties
 
