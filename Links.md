@@ -10,8 +10,8 @@ Retrieve a set of posts matching a certain link. This will return up to 100 post
 
 Parameter | Default | Options | Description 
 ----------|---------|---------|-------------
-link | null | - | The link to query by.
-platforms | null (i.e., all platforms) | Facebook, Twitter, Instagram, Youtube, Vine, Reddit  | The platforms from which to retrieve links. This value can be comma-separated.
+link | null | - | The link to query by. Required.
+platforms | null (i.e., all platforms) | facebook, twitter, instagram, youtube, vine, reddit  | The platforms from which to retrieve links. This value can be comma-separated.
 
 #### Response
 
