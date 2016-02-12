@@ -1,15 +1,15 @@
 ### Errors
 
-Every error returned by the CrowdTangle API will assume a standard format. The API will additionally return a proper http status as well. If a `200 ok` is returned, there was no error. 
+Every error returned by the CrowdTangle API will assume a standard format. The API will additionally return a proper http status as well. If a `200` is returned, there was no error. 
 
 #### Error Response
 
 Property | Type | Description
 ---------|------|-------------
-status | int | The HTTP status code.
-code | int | The CrowdTangle error code. See [CrowdTangle Error Codes](https://github.com/CrowdTangle/API/wiki/Errors#errorcodes).
-message | string | A user message describing the error.
-url | string | A url for more information, if available. 
+code | int | The [CrowdTangle error code](https://github.com/CrowdTangle/API/wiki/Errors#errorcodes), if available.
+message | string | A human-readable message describing the error. Always returned.
+status | int | The HTTP status code, if available.
+url | string | A URL for more information, if available. 
 
 For example:
 
@@ -17,7 +17,7 @@ For example:
 {
   "status": 401,
   "code": 30,
-  "message": "Please supply an api token"
+  "message": "Please supply an API token"
 }
 ```
 #### <a name="errorcodes"></a>CrowdTangle Error Codes
