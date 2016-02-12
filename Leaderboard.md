@@ -10,18 +10,18 @@ Retrieves leaderboard data for a certain list or set of accounts.
 
 Parameter | Default | Options | Description 
 ----------|---------|---------|-------------
-listId | 0 (i.e. the entire dashboard) | - | The list of the leaderboard to retrieve. This and accountIds are mutually exclusive. 
-accountIds | - | - | A list of accountIds to retrieve leaderboard data for. If both are sent, accountIds will be preferred. These should be provided comma-separated. 
-endDate | now | - | The endDate of the leaderboard range.  Timezone is UTC. Format is “yyyy-mm-dd” or “yyyy-mm-dd H:i:s”.
-startDate | One day earlier than `endDate` | - | The startDate of the leaderboard rage. Timezone is UTC. Format is “yyyy-mm-dd” or “yyyy-mm-dd H:i:s”. This must be before endDate.
+accountIds | - | - | A list of CrowdTangle accountIds to retrieve leaderboard data for. If both are sent, accountIds will be preferred. These should be provided comma-separated. 
 count | `50` | `1-100` | The number of [AccountStatistics](https://github.com/CrowdTangle/API/wiki/AccountStatistics) to return.
+endDate | now | - | The endDate of the leaderboard range.  Timezone is UTC. Format is “yyyy-mm-dd” or “yyyy-mm-ddThh:mm:ss”.
+listId | 0 (i.e. the entire dashboard) | - | The list of the leaderboard to retrieve. This and accountIds are mutually exclusive. If both are sent, accountIds will be preferred.
 offset | `0` | `> 0` | The number of rows to offset (generally used for pagination). Pagination links will also be provided in the response.
-sort | totalInteractionCount | `totalInteractionCount`, `interactionRate` | The method by which the accountStatistics are sorted. 
-order | desc | `asc` or `desc` | the order of the sort.
+orderBy | desc | `asc` or `desc` | the order of the sort.
+sortBy | totalInteractionCount | `totalInteractionCount`, `interactionRate` | The method by which the accountStatistics are sorted. 
+startDate | One day earlier than `endDate` | - | The startDate of the leaderboard rage. Timezone is UTC. Format is “yyyy-mm-dd” or “yyyy-mm-ddThh:mm:ss”. This must be before endDate.
 
 #### Response
 
-The Response contains both a status code and a result. The status will always be 200 if there is no error. The result contains an array of [accountStatistics objects](https://github.com/CrowdTangle/API/wiki/Post) and a [pagination object](https://github.com/CrowdTangle/API/wiki/Pagination) with URLs for both the next and previous page, if they exist. Below is an example response. 
+The Response contains both a status code and a result. The status will always be 200 if there is no error. The result contains an array of [accountStatistics objects](https://github.com/CrowdTangle/API/wiki/AccountStatistics) and a [pagination object](https://github.com/CrowdTangle/API/wiki/Pagination) with URLs for both the next and previous pages, if they exist. Below is an example response. 
 
 ```
 {
