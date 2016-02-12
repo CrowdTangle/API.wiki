@@ -5,22 +5,22 @@ A post object represents a single post from any of the supported platforms (e.g.
 
 Property | Type | Description 
 ---------|------|-------------
-id | int | the unique identifier of the post in the CrowdTangle system. This id is specific to CrowdTangle, not the platform from which the post originated.
-platform | enum (facebook, twitter, reddit, vine, youtube, instagram) | the platform on which the post was posted. E.g., Facebook, Twitter, Reddit, etc.
-date | date ("yyyy&#8209;mm&#8209;dd&nbsp;H:i:s") | The date and time the post was published.
-type | enum (photo, video, link, native_video, vine, youtube, tweet, status) | The type of the post.
-link | string | An external url that the post links to, if available. (Only for facebook).
+account | [Account](https://github.com/CrowdTangle/API/wiki/Account) | See [account](https://github.com/CrowdTangle/API/wiki/Account).
 caption | text | The caption to a photo, if available.
-message | text | The user submitted text on a post.
-postUrl | string | The url to access the post.
-subscriberCount | int | The number of subscriber the account had *when the post was published*. This is in contrast to the subscriberCount found on the [account](https://github.com/CrowdTangle/API/wiki/Account), which represents the current number of subscribers an account has.
-score | double | The score of a post as measured by the request. I.e. it will represent the overperforming score if the request `filterBy` specifies `overperforming`, the interaction rate if the request specifies `interaction_rate`, etc.
+date | date ("yyyy&#8209;mm&#8209;dd&nbsp;hh:mm:ss") | The date and time the post was published.
+id | int | The unique identifier of the post in the CrowdTangle system. This ID is specific to CrowdTangle, not the platform from which the post originated.
+link | string | An external URL that the post links to, if available. (Facebook only)
 media | Array of [media](#media) | An array of available media for the post.
+message | text | The user-submitted text on a post.
+platform | enum (facebook, instagram, reddit, twitter, vine, youtube) | The platform on which the post was posted. E.g., Facebook, Twitter, Reddit, etc.
+postUrl | string | The URL to access the post on its platform.
+score | double | The score of a post as measured by the request. E.g. it will represent the overperforming score if the request `sortBy` specifies `overperforming`, the interaction rate if the request specifies `interaction_rate`, etc.
 statistics | [Statistics](#statistics) | Performance metrics associated with the post. 
-account | [Account](https://github.com/CrowdTangle/API/wiki/Account) | see [account](https://github.com/CrowdTangle/API/wiki/Account).
+subscriberCount | int | The number of subscriber the account had *when the post was published*. This is in contrast to the subscriberCount found on the [account](https://github.com/CrowdTangle/API/wiki/Account), which represents the current number of subscribers an account has.
+type | enum (photo, video, link, native_video, vine, youtube, tweet, status) | The type of the post.
 
 ### <a name="statistics"></a>Statistics
-Two sets of metrics for a post: actual and expected. The actual represents the actual metrics of the post. For instance, likeCount or commentCount. The expected represents the expected metric given that post's benchmark, as calculated by crowdTangle. These metrics differ by `platform`. For instance, Facebook will include, "likeCount," "commentCount," and "shareCount" while twitter includes "likeCount" and "retweetCount." The full list is below. 
+Two sets of metrics for a post: `actual` and `expected`. `actual` represents the actual metrics of the post, e.g., likeCount or commentCount. `expected` represents what that post's metrics were expected to be given that post's properties, as calculated by CrowdTangle. These metrics differ by `platform`. For instance, Facebook will include, "likeCount," "commentCount," and "shareCount" while Twitter includes "likeCount" and "retweetCount." The full list is below. 
 
 #### Properties
 
@@ -34,7 +34,7 @@ expected | Map&lt;String,&nbsp;Long&gt; | A set of key-values pairs representing
 Property | platforms
 ---------|-------------
 likeCount | Facebook, Twitter, Vine, Youtube
-commentCount | Facebook, Instagram, Vine, Reddit, Youtube 
+commentCount | Facebook, Instagram, Reddit, Vine, Youtube 
 shareCount | Facebook
 retweetCount | Twitter
 favoriteCount | Instagram
@@ -50,8 +50,8 @@ The media object represents a piece of media (e.g., video, photo) for a post. It
 
 Property | Type | Description
 ---------|------|-------------
-Type     | enum (photo or video) | The type of the media.
-url | string | the source of the media.
-Height | int | The height.
-Width | int | The width.
+type     | enum (photo or video) | The type of the media.
+url | string | The source of the media.
+height | int | The height.
+width | int | The width.
 full | string | The source of the full-sized version of the media. 
