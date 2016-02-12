@@ -6,8 +6,8 @@ An Account Object represents a page, account or user on a given platform.
 
 Property | Type | Descriptions
 ---------|------|-------------
-handle | string | The handle or vanity url of the account.
-id | int | The unique identifier of the account in the CrowdTangle system. This id is specific to CrowdTangle, not the platform on which the account exists. 
+handle | string | The handle or vanity URL of the account.
+id | int | The unique identifier of the account in the CrowdTangle system. This ID is specific to CrowdTangle, not the platform on which the account exists. 
 name | string | The name of the account.
 platform | enum (facebook, instagram, reddit, twitter, vine, youtube) | The platform on which the account exists. 
 profileImage | string | A URL pointing at the profile image.
