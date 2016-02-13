@@ -30,64 +30,49 @@ The Response contains both a status code and a result. The status will always be
     "accountStatistics": [
       {
         "account": {
-          "id": 10,
-          "name": "Jim Webb",
-          "handle": "IHeardMyCountryCalling",
-          "profileImage": "https://scontent.xx.fbcdn.net/hprofile-xaf1/v/t1.0-1/c0.0.50.50/p50x50/10298910_238927766297150_6590274225174117876_n.jpg?oh=fceade0a92f0466796487510df33b65e&oe=57039BE3",
-          "subscriberCount": 45911,
-          "url": "//www.facebook.com/232634213593172",
+          "id": 4991,
+          "name": "The Gregory Brothers",
+          "handle": "gregorybrothers",
+          "profileImage": "https://scontent.xx.fbcdn.net/hprofile-xpa1/v/t1.0-1/p50x50/941740_10151612443924284_2129698880_n.jpg?oh=92f384e2853bda529f23763f45262a15&oe=573309A9",
+          "subscriberCount": 157691,
+          "url": "https://www.facebook.com/46060559283",
+          "platform": "Facebook",
           "verified": true
         },
         "summary": {
-          "shareCount": 2252,
-          "totalInteractionCount": 11983,
-          "postCount": 7,
-          "interactionRate": 3.7267757182374592,
-          "likeCount": 8887,
-          "commentCount": 844
+          "shareCount": 503,
+          "totalInteractionCount": 1476,
+          "postCount": 2,
+          "interactionRate": 0.46836029472428303,
+          "likeCount": 889,
+          "commentCount": 84
         },
         "breakdown": {
           "native_video": {
-            "shareCount": 127,
-            "totalInteractionCount": 609,
+            "shareCount": 499,
+            "totalInteractionCount": 1322,
             "postCount": 1,
-            "interactionRate": 1.32647949,
-            "likeCount": 448,
-            "commentCount": 34
-          },
-          "link": {
-            "shareCount": 992,
-            "totalInteractionCount": 4518,
-            "postCount": 2,
-            "interactionRate": 4.92038945,
-            "likeCount": 3156,
-            "commentCount": 370
+            "interactionRate": 0.83898687,
+            "likeCount": 749,
+            "commentCount": 74
           },
           "photo": {
-            "shareCount": 1037,
-            "totalInteractionCount": 4983,
-            "postCount": 3,
-            "interactionRate": 3.6205506,
-            "likeCount": 3560,
-            "commentCount": 386
-          },
-          "status": {
-            "shareCount": 96,
-            "totalInteractionCount": 1873,
+            "shareCount": 4,
+            "totalInteractionCount": 154,
             "postCount": 1,
-            "interactionRate": 4.07963233,
-            "likeCount": 1723,
-            "commentCount": 54
+            "interactionRate": 0.09774799,
+            "likeCount": 140,
+            "commentCount": 10
           }
         },
         "subscriberData": {
-          "initialCount": 44121,
-          "finalCount": 45911
+          "initialCount": 157566,
+          "finalCount": 157691
         }
       }
     ],
     "pagination": {
-      "nextPage": "localhost:8080/spur/leaderboard?token=FdCb9kOTCMfGFPM9mvASuhDb5o57xZ22cCS9SNNr&startDate=2016-01-01&order=desc&sort=interactionRate&count=1&listId=5&offset=1"
+      "previousPage": "https://api.crowdtangle.com/leaderboard?token=[your-token-here]&startDate=2016-02-10&order=desc&sort=total_interactions&count=1&listId=28763&offset=6"
     }
   }
 }
