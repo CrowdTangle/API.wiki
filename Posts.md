@@ -31,86 +31,104 @@ The Response contains both a status code and a result. The status will always be
   "result": {
     "posts": [
       {
-        "id": 13858,
+        "id": 1662400672,
         "platform": "Facebook",
-        "date": "2016-01-23 13:30:00",
-        "type": "native_video",
-        "message": "I will be the greatest job-producing president in American history. #MakeAmericaGreatAgain #Trump2016",
-        "postUrl": "https://www.facebook.com/DonaldTrump/posts/10156559989840725",
-        "subscriberCount": 5217848,
-        "score": 574.8846153846154,
+        "date": "2016-02-09 15:00:00",
+        "type": "photo",
+        "message": "Happy Birthday to #Phillies Wall of Famer John Kruk!",
+        "expandedLinks": {
+          "https://www.facebook.com/Phillies/photos/a.188899285491.269976.93625750491/10156590943270492/?type=3": "https://www.facebook.com/Phillies/photos/a.188899285491.269976.93625750491/10156590943270492/?type=3"
+        },
+        "link": "https://www.facebook.com/Phillies/photos/a.188899285491.269976.93625750491/10156590943270492/?type=3",
+        "postUrl": "https://www.facebook.com/Phillies/posts/10156590943270492",
+        "subscriberCount": 1684347,
+        "score": 8.738522954091817,
         "media": [
           {
-            "type": "video",
-            "url": "https://scontent.xx.fbcdn.net/hads-xfa1/v/t42.1790-4/12613138_178430599182952_2139628805_n.mp4?efg=eyJ2ZW5jb2RlX3RhZyI6InN2ZV9zZCJ9&oh=c98816c4647c3739e63f533d8b600fd9&oe=56A84489",
-            "height": 0,
-            "width": 0
-          },
-          {
             "type": "photo",
-            "url": "https://scontent.xx.fbcdn.net/hvthumb-xap1/v/t15.0-10/s720x720/12402597_542094965966431_1238448393_n.jpg?oh=962c6328ba801f0328f183955b12774c&oe=5735CDC6",
-            "height": 405,
+            "url": "https://scontent.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/p720x720/12728987_10156590943270492_90073343638331316_n.jpg?oh=c7a16bfd8b41e13fdf54e62daa07795c&oe=576AD842",
+            "height": 720,
             "width": 720,
-            "full": "https://scontent.xx.fbcdn.net/hvthumb-xap1/v/t15.0-10/s720x720/12402597_542094965966431_1238448393_n.jpg?oh=962c6328ba801f0328f183955b12774c&oe=5735CDC6"
+            "full": "https://scontent.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/p720x720/12728987_10156590943270492_90073343638331316_n.jpg?oh=c7a16bfd8b41e13fdf54e62daa07795c&oe=576AD842"
           }
         ],
         "statistics": {
-          "likeCount": 102326,
-          "shareCount": 14947,
-          "commentCount": 7754
+          "actual": {
+            "likeCount": 11467,
+            "shareCount": 1202,
+            "commentCount": 465
+          },
+          "expected": {
+            "likeCount": 1341,
+            "shareCount": 109,
+            "commentCount": 53
+          }
         },
         "account": {
-          "id": 8,
-          "name": "Donald J. Trump",
-          "handle": "DonaldTrump",
-          "profileImage": "https://scontent.xx.fbcdn.net/hprofile-xfa1/v/t1.0-1/p50x50/557493_10151443611110725_645976657_n.jpg?oh=c8e12131eaba8cc097e0b6ad9b45cdaf&oe=571205D4",
-          "subscriberCount": 5217848,
-          "url": "//www.facebook.com/153080620724",
+          "id": 992,
+          "name": "Philadelphia Phillies",
+          "handle": "Phillies",
+          "profileImage": "https://scontent.xx.fbcdn.net/hprofile-xtf1/v/t1.0-1/c2.0.50.50/p50x50/11071520_10155399073885492_8940408125488144001_n.jpg?oh=e495e3b2b84c0f5c5e1afdc14bcdeda2&oe=572FF388",
+          "subscriberCount": 1684278,
+          "url": "https://www.facebook.com/93625750491",
+          "platform": "Facebook",
           "verified": true
         }
       },
       {
-        "id": 14183,
+        "id": 1420254373,
         "platform": "Facebook",
-        "date": "2016-01-23 00:42:18",
+        "date": "2016-01-10 18:00:00",
         "type": "native_video",
-        "message": "Yesterday, the Washington Post exposed my \"criminal\" past. Here's what they didn't find:",
-        "postUrl": "https://www.facebook.com/MarcoRubio/posts/10153862675872708",
-        "subscriberCount": 1180800,
-        "score": 318,
+        "message": "My cats are always coming up with new, innovative ways to sit around.",
+        "expandedLinks": {
+          "https://www.facebook.com/TaylorSwift/videos/10153444965190369/": "https://www.facebook.com/TaylorSwift/videos/10153444965190369/"
+        },
+        "link": "https://www.facebook.com/TaylorSwift/videos/10153444965190369/",
+        "postUrl": "https://www.facebook.com/TaylorSwift/posts/10153444966305369",
+        "subscriberCount": 73987186,
+        "score": 1.9512645914396887,
         "media": [
           {
             "type": "video",
-            "url": "https://video.xx.fbcdn.net/hvideo-xft1/v/t42.1790-2/12619362_1857669961125962_120529784_n.mp4?efg=eyJybHIiOjMwMCwicmxhIjo1MTIsInZlbmNvZGVfdGFnIjoic3ZlX3NkIn0%3D&rl=300&vabr=118&oh=dba7756afb076d35c32532b22f8bb123&oe=56A87778",
+            "url": "https://video.xx.fbcdn.net/hvideo-xpf1/v/t42.1790-2/12554346_488798491321974_655798697_n.mp4?efg=eyJybHIiOjY5MywicmxhIjo1MTIsInZlbmNvZGVfdGFnIjoic3ZlX3NkIn0%3D&rl=693&vabr=385&oh=c4b0d0a140392ed1e70467ad873dcfc2&oe=5695EC62",
             "height": 0,
             "width": 0
           },
           {
             "type": "photo",
-            "url": "https://scontent.xx.fbcdn.net/hvthumb-xtp1/v/t15.0-10/s720x720/12514627_944015212313503_226706176_n.jpg?oh=46b229d9536616033cfdd2918c092497&oe=57005C0C",
-            "height": 405,
-            "width": 720,
-            "full": "https://scontent.xx.fbcdn.net/hvthumb-xtp1/v/t15.0-10/s720x720/12514627_944015212313503_226706176_n.jpg?oh=46b229d9536616033cfdd2918c092497&oe=57005C0C"
+            "url": "https://scontent.xx.fbcdn.net/hvthumb-xpf1/v/t15.0-10/12474268_154354148269681_1401415196_n.jpg?oh=b115918988612d0127afb88fc9aacfbe&oe=5707855C",
+            "height": 640,
+            "width": 640,
+            "full": "https://scontent.xx.fbcdn.net/hvthumb-xpf1/v/t15.0-10/12474268_154354148269681_1401415196_n.jpg?oh=b115918988612d0127afb88fc9aacfbe&oe=5707855C"
           }
         ],
         "statistics": {
-          "likeCount": 2440,
-          "shareCount": 636,
-          "commentCount": 241
+          "actual": {
+            "likeCount": 292702,
+            "shareCount": 15414,
+            "commentCount": 12828
+          },
+          "expected": {
+            "likeCount": 156596,
+            "shareCount": 4421,
+            "commentCount": 3463
+          }
         },
         "account": {
-          "id": 16,
-          "name": "Marco Rubio",
-          "handle": "MarcoRubio",
-          "profileImage": "https://scontent.xx.fbcdn.net/hprofile-xaf1/v/t1.0-1/p50x50/11128853_10153192161317708_8351891587413733340_n.jpg?oh=ac4531851a981123d63256ce38bef530&oe=57136C37",
-          "subscriberCount": 1180800,
-          "url": "//www.facebook.com/58736997707",
+          "id": 9083,
+          "name": "Taylor Swift",
+          "handle": "TaylorSwift",
+          "profileImage": "https://scontent.xx.fbcdn.net/hprofile-xap1/v/t1.0-1/p50x50/11150774_10153232704320369_3378858180737383272_n.jpg?oh=0d9a4e1405c00c62b897eaa65a14b485&oe=5760798E",
+          "subscriberCount": 74119961,
+          "url": "https://www.facebook.com/19614945368",
+          "platform": "Facebook",
           "verified": true
         }
       }
     ],
     "pagination": {
-      "nextPage": "localhost:8080/spur/posts?token=FdCb9kOTCMfGFPM9mvASuhDb5o57xZ22cCS9SNNr&filterBy=overperforming&endDate=2016-01-29T16:40&startDate=2016-01-22T16:40:29&lists=5&count=10&offset=10"
+      "nextPage": "https://api.crowdtangle.com/posts?token=[your-token-here]&filterBy=overperforming&endDate=2016-02-13T00:41&startDate=2016-02-12T18:41:02&count=10&offset=10"
     }
   }
 }
