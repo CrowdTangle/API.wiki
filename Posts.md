@@ -157,43 +157,59 @@ The response contains a status code and a result. The result is an array of post
 {
   "status": 200,
   "result": {
-    "id": 16009,
-    "platform": "Facebook",
-    "date": "2016-01-29 01:10:44",
-    "type": "native_video",
-    "message": "Draymond Green held back tears after All-Star selection to avoid becoming a meme.",
-    "postUrl": "https://www.facebook.com/bleacherreport/posts/10153775528596006",
-    "subscriberCount": 4186549,
-    "score": 0,
-    "media": [
+    "posts": [
       {
-        "type": "video",
-        "url": "https://video.xx.fbcdn.net/hvideo-xpf1/v/t42.1790-2/12658204_463476057177261_45368231_n.mp4?efg=eyJ2ZW5jb2RlX3RhZyI6InN2ZV9zZCJ9&rl=300&vabr=112&oh=36913a6df17d0b4bb4dc32ab5ca29a1c&oe=56AE8052",
-        "height": 0,
-        "width": 0
-      },
-      {
-        "type": "photo",
-        "url": "https://scontent.xx.fbcdn.net/hvthumb-xfp1/v/t15.0-10/12474672_422368541305382_1291183026_n.jpg?oh=af55060eff755aa500dca861bc8c3f08&oe=57347C27",
-        "height": 360,
-        "width": 640,
-        "full": "https://scontent.xx.fbcdn.net/hvthumb-xfp1/v/t15.0-10/12474672_422368541305382_1291183026_n.jpg?oh=af55060eff755aa500dca861bc8c3f08&oe=57347C27"
+        "id": 1686762829,
+        "platform": "Facebook",
+        "date": "2016-02-12 23:38:46",
+        "type": "native_video",
+        "message": "Draymond at Foot Locker for #NBAAllStarTO",
+        "expandedLinks": {
+          "https://www.facebook.com/warriors/videos/10154014482272526/": "https://www.facebook.com/warriors/videos/10154014482272526/"
+        },
+        "link": "https://www.facebook.com/warriors/videos/10154014482272526/",
+        "postUrl": "https://www.facebook.com/warriors/posts/10154014482272526",
+        "subscriberCount": 6041837,
+        "score": 1.8692512774938903,
+        "media": [
+          {
+            "type": "video",
+            "url": "https://www.facebook.com/video/playback/playlist.m3u8?v=10154014482272526",
+            "height": 0,
+            "width": 0
+          },
+          {
+            "type": "photo",
+            "url": "https://scontent.xx.fbcdn.net/hprofile-xlp1/v/t1.0-1/fb20/p720x720/12509575_10153943497772526_1753828545744411762_n.png?oh=cf8823a466945bfbcc5afbbb9d923ce1&oe=5737366B",
+            "height": 720,
+            "width": 720,
+            "full": "https://scontent.xx.fbcdn.net/hprofile-xlp1/v/t1.0-1/fb20/p720x720/12509575_10153943497772526_1753828545744411762_n.png?oh=cf8823a466945bfbcc5afbbb9d923ce1&oe=5737366B"
+          }
+        ],
+        "statistics": {
+          "actual": {
+            "likeCount": 10706,
+            "shareCount": 460,
+            "commentCount": 5661
+          },
+          "expected": {
+            "likeCount": 8327,
+            "shareCount": 557,
+            "commentCount": 118
+          }
+        },
+        "account": {
+          "id": 19889,
+          "name": "Golden State Warriors",
+          "handle": "warriors",
+          "profileImage": "https://scontent.xx.fbcdn.net/hprofile-xlp1/v/t1.0-1/p50x50/12509575_10153943497772526_1753828545744411762_n.png?oh=751f89516902de613a3f8bf94f7c2517&oe=576777CC",
+          "subscriberCount": 6047962,
+          "url": "https://www.facebook.com/47657117525",
+          "platform": "Facebook",
+          "verified": true
+        }
       }
-    ],
-    "statistics": {
-      "likeCount": 4577,
-      "shareCount": 382,
-      "commentCount": 140
-    },
-    "account": {
-      "id": 41,
-      "name": "Bleacher Report",
-      "handle": "bleacherreport",
-      "profileImage": "https://scontent.xx.fbcdn.net/hprofile-xfa1/v/t1.0-1/p50x50/1901742_10151938867086006_1282841025_n.png?oh=ac588e97433879fa491df58bcc097934&oe=573EC6C1",
-      "subscriberCount": 4186549,
-      "url": "//www.facebook.com/7331091005",
-      "verified": true
-    }
+    ]
   }
 }
 ``` 
