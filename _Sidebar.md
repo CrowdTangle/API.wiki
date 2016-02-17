@@ -6,11 +6,12 @@
 - [/links](https://github.com/CrowdTangle/API/wiki/Links)
 
 ### Objects
- - [account](https://github.com/CrowdTangle/API/wiki/Account)
- - [post](https://github.com/CrowdTangle/API/wiki/Post)
- - [accountStatistics](https://github.com/CrowdTangle/API/wiki/AccountStatistics)
+ - [Account](https://github.com/CrowdTangle/API/wiki/Account)
+ - [Post](https://github.com/CrowdTangle/API/wiki/Post)
+ - [AccountStatistics](https://github.com/CrowdTangle/API/wiki/AccountStatistics)
 
 ### Additional Information
- - [pagination](https://github.com/CrowdTangle/API/wiki/Pagination)
- - [errors](https://github.com/CrowdTangle/API/wiki/Errors)
- - [formats](https://github.com/CrowdTangle/API/wiki/Formats)
+ - [Pagination](https://github.com/CrowdTangle/API/wiki/Pagination)
+ - [Errors](https://github.com/CrowdTangle/API/wiki/Errors)
+ - [Formats](https://github.com/CrowdTangle/API/wiki/Formats)
+ - [Upgrading](https://github.com/CrowdTangle/API/wiki/Upgrading)
