@@ -10,7 +10,7 @@ The CrowdTangle API expects the API token to be included either as a custom head
 
 ```
 // as a custom header
-curl "http://api.crowdtangle.com/posts"
+curl "https://api.crowdtangle.com/posts"
   -H "x-api-token: your-api-token"
 
 // as a query parameter 
