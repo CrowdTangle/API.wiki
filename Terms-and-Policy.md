@@ -3,7 +3,7 @@ By using the CrowdTangle API, you agree to follow the guidelines set forth by th
 ## Things you care about
 
 - Tokens
-    - Calls will succeed only if accompanied by a token, which you can find in your dashboard.
+    - To make calls to the API, you must use your own token(s), which you can find in your dashboard(s). 
 - Rate Limits
     - Limit calls to 2 per minute per token. We also have internal limits for memory/data/CPU usage and will contact users who go over them.
 
