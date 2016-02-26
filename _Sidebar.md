@@ -15,3 +15,4 @@
  - [Errors](https://github.com/CrowdTangle/API/wiki/Errors)
  - [Formats](https://github.com/CrowdTangle/API/wiki/Formats)
  - [Upgrading](https://github.com/CrowdTangle/API/wiki/Upgrading)
+ - [Policy](https://github.com/CrowdTangle/API/wiki/Terms-and-Policy)
