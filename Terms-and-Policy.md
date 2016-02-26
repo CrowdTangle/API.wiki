@@ -1,13 +1,13 @@
 By using the CrowdTangle API, you agree to follow the guidelines set forth by the following policy:
 
-## Things you care about
+## Things You Care About
 
 - Tokens
     - To make calls to the API, you must use your own token(s), which you can find in your dashboard(s). 
 - Rate Limits
     - Limit calls to 2 per minute per token. We also have internal limits for memory/data/CPU usage and will contact users who go over them.
 
-## Boring stuff
+## Boring Stuff
 
 - Platforms
     - The CrowdTangle API includes data from social media platforms. The platforms' individual policies apply to similar objects from CrowdTangle. For example, relevant data from a Facebook post found through the CrowdTangle API remains bound by the Facebook policies.
