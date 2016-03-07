@@ -16,7 +16,7 @@ endDate | now | - | The endDate of the leaderboard range.  Timezone is UTC. Form
 listId | 0 (i.e. the entire dashboard) | - | The list of the leaderboard to retrieve. This and accountIds are mutually exclusive. If both are sent, accountIds will be preferred.
 offset | `0` | `> 0` | The number of rows to offset (generally used for pagination). Pagination links will also be provided in the response.
 orderBy | desc | `asc` or `desc` | the order of the sort.
-sortBy | totalInteractionCount | `totalInteractionCount`, `interactionRate` | The method by which the accountStatistics are sorted. 
+sortBy | totalInteractionCount | `total_interactions`, `interaction_rate` | The method by which the accountStatistics are sorted. 
 startDate | One day earlier than `endDate` | - | The startDate of the leaderboard rage. Timezone is UTC. Format is “yyyy-mm-dd” or “yyyy-mm-ddThh:mm:ss”. This must be before endDate.
 
 #### Response
