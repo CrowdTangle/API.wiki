@@ -10,10 +10,10 @@ Retrieves leaderboard data for a certain list or set of accounts.
 
 Parameter | Default | Options | Description 
 ----------|---------|---------|-------------
-accountIds | - | - | A list of CrowdTangle accountIds to retrieve leaderboard data for. These should be provided comma-separated. This and listId are mutually exclusive. If both are sent, accountIds will be preferred.
+accountIds | - | - | A list of CrowdTangle accountIds to retrieve leaderboard data for. These should be provided comma-separated. This and listId are mutually exclusive; if both are sent, accountIds will be preferred.
 count | `50` | `1-100` | The number of [AccountStatistics](https://github.com/CrowdTangle/API/wiki/AccountStatistics) to return.
 endDate | now | - | The endDate of the leaderboard range.  Timezone is UTC. Format is “yyyy-mm-dd” or “yyyy-mm-ddThh:mm:ss”.
-listId | 0 (i.e. the entire dashboard) | - | The list of the leaderboard to retrieve. This and accountIds are mutually exclusive. If both are sent, accountIds will be preferred.
+listId | 0 (i.e. the entire dashboard) | - | The list of the leaderboard to retrieve. This and accountIds are mutually exclusive; if both are sent, accountIds will be preferred.
 offset | `0` | `> 0` | The number of rows to offset (generally used for pagination). Pagination links will also be provided in the response.
 orderBy | desc | `asc` or `desc` | the order of the sort.
 sortBy | totalInteractionCount | `total_interactions`, `interaction_rate` | The method by which the accountStatistics are sorted. 
