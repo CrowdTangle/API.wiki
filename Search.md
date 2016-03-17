@@ -21,7 +21,7 @@ minInteractions | `0` | `> 0` | If set, will exclude posts with total interactio
 offset | `0` | `> 0` | The number of posts to offset (generally used for pagination). Pagination links will also be provided in the response.
 minSubscriberCount | `0` | `> 0` | The minimum number of subscribers an Account must have to be included in the search results. 
 not | `null` | - | A corollary to `and,` `not` will exclude all posts matching this word. 
-notInAccountIds | null | A comma-separated list if the IDs of accounts to search exclude. This behaves the same as notInListIds, except for specific accounts. 
+notInAccountIds | null | - |A comma-separated list if the IDs of accounts to search exclude. This behaves the same as notInListIds, except for specific accounts. 
 notInListIds | null | - |  A comma-separated list if the the IDs of lists or saved searches to exclude from results. For instance, if don't want to see news outlet mentioned of your search term, 'Lebron James,' you could exclude your sports publishers list.
 notInTitle | `null` | - | Exclude all posts whose _page_ title matches this term.
 platforms | `null` (i.e., all platforms) | facebook, instagram, reddit, twitter, vine, youtube  | The platforms from which to retrieve posts. This value can be comma-separated.
