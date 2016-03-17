@@ -2,6 +2,7 @@
 
 ### Endpoints
 - [/posts](https://github.com/CrowdTangle/API/wiki/Posts)
+- [/posts/search](https://github.com/CrowdTangle/API/wiki/Search)
 - [/leaderboard](https://github.com/CrowdTangle/API/wiki/Leaderboard)
 - [/links](https://github.com/CrowdTangle/API/wiki/Links)
 
