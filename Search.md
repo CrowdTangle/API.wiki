@@ -1,6 +1,6 @@
 ## GET /posts/search
 
-```note: Access to the Search is restricted to a limited set customers and usage requires prior approval by CrowdTangle.```
+*Note: Access to the Search is restricted to a limited set customers and usage requires prior approval by CrowdTangle.*
 
 Retrieve a set of posts for the given parameters and search terms. This endpoint, unlike the main `/posts` endpoint, searches the entire, cross-platform, CrowdTangle system of posts. I can be limited by lists an accounts, but by default, will search beyond the dashboard the token is associated with.
 
