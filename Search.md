@@ -15,7 +15,7 @@ Parameter | Default | Options | Description
 and | `null` | - | An AND term that is added to the search query. For instance, if your `searchTerm` is 'lebron james, steph curry' and your `and` term is 'GOAT,' the posts must match ('lebron james' AND 'GOAT') OR ('steph curry' AND 'GOAT')
 count | `10` | `1-100` | The number of posts to return.
 endDate | now | - | The latest date at which a post could be posted. Timezone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00).
-inAccountIds | null | A comma-separated list if the IDs of accounts to search within. 
+inAccountIds | null | - |A comma-separated list if the IDs of accounts to search within. 
 inListIds | null | - | A comma-separated list if the IDs of lists or saved searches to search within. 
 minInteractions | `0` | `> 0` | If set, will exclude posts with total interactions below this threshold.
 offset | `0` | `> 0` | The number of posts to offset (generally used for pagination). Pagination links will also be provided in the response.
