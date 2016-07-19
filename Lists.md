@@ -14,23 +14,23 @@ This endpoint accepts no parameters other than the token.
 
 ```
 {
-status: 200,
-result: {
-lists: [
-{
-id: 68086,
-title: "Celebrity Sightings",
-type: "SAVED_POSTS"
-},
-{
-id: 73914,
-title: "test",
-type: "SAVED_SEARCH"
-},
-{
-id: 74344,
-title: "Native Video",
-type: "LIST"
-}]
+    status: 200,
+    result: {
+        lists: [{
+            id: 1,
+            title: "Best Star Wars Tweets",
+            type: "SAVED_POSTS"
+        },
+        {
+            id: 73914,
+            title: "#r2d2",
+            type: "SAVED_SEARCH"
+        },
+        {
+            id: 74344,
+            title: "Star Wars Characters",
+            type: "LIST"
+        }]
+    }
 }
-}```
+```
