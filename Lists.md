@@ -12,6 +12,8 @@ This endpoint accepts no parameters other than the token.
 
 #### Response
 
+The Response contains both a status code and a result. The status will always be 200 if there is no error. The result contains an array of list objects. 
+
 ```
 {
     status: 200,
