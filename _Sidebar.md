@@ -5,10 +5,12 @@
 - [/posts/search](https://github.com/CrowdTangle/API/wiki/Search)
 - [/leaderboard](https://github.com/CrowdTangle/API/wiki/Leaderboard)
 - [/links](https://github.com/CrowdTangle/API/wiki/Links)
+- [/lists](https://github.com/CrowdTangle/API/wiki/lists)
 
 ### Objects
  - [Account](https://github.com/CrowdTangle/API/wiki/Account)
  - [Post](https://github.com/CrowdTangle/API/wiki/Post)
+ - [List](https://github.com/CrowdTangle/API/wiki/List)
  - [AccountStatistics](https://github.com/CrowdTangle/API/wiki/AccountStatistics)
 
 ### Additional Information
