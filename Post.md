@@ -37,15 +37,20 @@ expected | Map&lt;String,&nbsp;Long&gt; | A set of key-values pairs representing
 
 Property | platforms
 ---------|-------------
+angryCount | Facebook
 commentCount | Facebook, Instagram, Reddit, Vine, Youtube 
 favoriteCount | Instagram
+hahaCount | Facebook
 likeCount | Facebook, Twitter, Vine, Youtube
 loopCount | Vine
+loveCount | Facebook
 repostCount | Vine
 retweetCount | Twitter
+sadCount | Facebook
 shareCount | Facebook
 upCount | Reddit
 viewCount | Youtube
+wowCount | Facebook
 
 ### <a name="media"></a>Media
 The media object represents a piece of media (e.g., video, photo) for a post. It contains the type, source and any additional metadata.
