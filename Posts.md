@@ -12,7 +12,7 @@ Parameter | Default | Options | Description
 ----------|---------|---------|-------------
 count | `10` | `1-100` | The number of posts to return.
 endDate | now | - | The latest date at which a post could be posted. Timezone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00).
-listIds | null (i.e. the entire dashboard) | - | The IDs of lists or saved searches to retrieve. These can be separated by commas to include multiple lists.
+listIds | `null` (i.e. the entire dashboard) | - | The IDs of lists or saved searches to retrieve. These can be separated by commas to include multiple lists.
 minInteractions | `0` | `> 0` | If set, will exclude posts with total interactions below this threshold.
 offset | `0` | `> 0` | The number of posts to offset (generally used for pagination). Pagination links will also be provided in the response.
 searchTerm | `null` | Any string | Returns only posts that match this search term. Terms AND automatically. Separate with commas for OR, use quotes for phrases. E.g. CrowdTangle API -> AND. CrowdTangle, API -> OR. "CrowdTangle API" -> AND in that exact order.
