@@ -11,7 +11,7 @@ Retrieve a set of posts matching a certain link. This will return up to 100 post
 Parameter | Default | Options | Description 
 ----------|---------|---------|-------------
 count | 100 | 1 - 100 | The number of posts to return.
-link | null | - | The link to query by. Required.
+link | `null` | - | The link to query by. Required.
 includeSummary | false | - | Adds a "summary" section with AccountStatistics for each platform that has posted this link. It will look beyond the count requested to summarize across the time searched.
 offset | 0 | >= 0 | The number of posts to offset (generally used for pagination). Pagination links will also be provided in the response.
 platforms | `null` (i.e., all platforms) | `facebook`, `instagram`, `reddit`, `twitter`, `vine`, `youtube`  | The platforms from which to retrieve links. This value can be comma-separated.
