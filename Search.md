@@ -14,7 +14,7 @@ Parameter | Default | Options | Description
 ----------|---------|---------|-------------
 and | `null` | - | An AND term that is added to the search query. For instance, if your `searchTerm` is 'lebron james, steph curry' and your `and` term is 'GOAT,' the posts must match ('lebron james' AND 'GOAT') OR ('steph curry' AND 'GOAT')
 count | `10` | `1-100` | The number of posts to return.
-endDate | now | - | The latest date at which a post could be posted. Timezone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00).
+endDate | now | - | The latest date at which a post could be posted. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00).
 inAccountIds | null | - |A comma-separated list of the IDs of accounts to search within. 
 inListIds | null | - | A comma-separated list of the IDs of lists or saved searches to search within. 
 minInteractions | `0` | `> 0` | If set, will exclude posts with total interactions below this threshold.
@@ -27,7 +27,7 @@ offset | `0` | `> 0` | The number of posts to offset (generally used for paginat
 platforms | `null` (i.e., all platforms) | facebook, instagram, reddit, twitter, vine, youtube  | The platforms from which to retrieve posts. This value can be comma-separated.
 searchTerm | `null` | Any string | Returns only posts that match this search term. Terms AND automatically. Separate with commas for OR, use quotes for phrases. E.g. CrowdTangle API -> AND. CrowdTangle, API -> OR. "CrowdTangle API" -> AND in that exact order.
 sortBy | `overperforming` | `date`, `interaction_rate`, `overperforming`, `total_interactions`, `underperforming` | The method by which to filter and order posts.
-startDate | `null`| - | The earliest date at which a post could be posted. Timezone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00). This must be before endDate. Timeframe and startDate are mutually exclusive; if both are passed, startDate will be preferred.
+startDate | `null`| - | The earliest date at which a post could be posted. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00). This must be before endDate. Timeframe and startDate are mutually exclusive; if both are passed, startDate will be preferred.
 timeframe | `6 HOUR` | Any valid SQL interval (No, we don't pass it through to our database. Don't be silly) | The interval of time to consider from the endDate. Timeframe and startDate are mutually exclusive; if both are passed, startDate will be preferred.
 types | `null` (all) | `link`, `native_video`, `photo`, `status`, `tweet`, `video`, `vine`, `youtube` | The type of posts to include. These can be separated by commas to include multiple types.
 verifiedOnly | `false` | - | Limit results to verified accounts only. Note, this only applies to platforms that supply information about verified accounts. For instance, this will never return any posts on Vine.
