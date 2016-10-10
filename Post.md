@@ -7,7 +7,7 @@ Property | Type | Description
 ---------|------|-------------
 account | [Account](https://github.com/CrowdTangle/API/wiki/Account) | See [account](https://github.com/CrowdTangle/API/wiki/Account).
 caption | text | The caption to a photo, if available.
-date | date ("yyyy&#8209;mm&#8209;dd&nbsp;hh:mm:ss") | The date and time the post was published.
+date | date ("yyyy&#8209;mm&#8209;dd&nbsp;hh:mm:ss") | The date and time the post was published. Time zone is UTC.
 description | text | Further details, if available. Associated with links or images across different platforms.
 expandedLinks | map of text | A map where the keys are the original links that came in the post (which are often shortened), and the values are the expanded links. 
 id | int | The unique identifier of the post in the CrowdTangle system. This ID is specific to CrowdTangle, not the platform from which the post originated.
@@ -20,7 +20,7 @@ score | double | The score of a post as measured by the request. E.g. it will re
 statistics | [Statistics](#statistics) | Performance metrics associated with the post. 
 subscriberCount | int | The number of subscriber the account had *when the post was published*. This is in contrast to the subscriberCount found on the [account](https://github.com/CrowdTangle/API/wiki/Account), which represents the current number of subscribers an account has.
 type | enum (photo, video, link, native_video, vine, youtube, tweet, status) | The type of the post.
-updated | date ("yyyy&#8209;mm&#8209;dd&nbsp;hh:mm:ss") | The date and time the post was most recently updated, which is most often via new scores.
+updated | date ("yyyy&#8209;mm&#8209;dd&nbsp;hh:mm:ss") | The date and time the post was most recently updated, which is most often via new scores. Time zone is UTC.
 
 
 ### <a name="statistics"></a>Statistics
