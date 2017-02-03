@@ -24,7 +24,7 @@ notInAccountIds | null | - |A comma-separated list of the IDs of accounts to exc
 notInListIds | null | - |  A comma-separated list of the the IDs of lists or saved searches to exclude from results. For instance, if don't want to see news outlet mentions of your search term, 'Lebron James,' you could exclude your sports publishers list.
 notInTitle | `null` | - | Exclude all posts whose _account_ title matches this term. E.g. search for "CrowdTangle" but ignore any accounts that include the word "CrowdTangle" to see what other accounts are posting.
 offset | `0` | `> 0` | The number of posts to offset (generally used for pagination). Pagination links will also be provided in the response.
-platforms | `null` (i.e., all platforms) | facebook, instagram, reddit, twitter, vine, youtube  | The platforms from which to retrieve posts. This value can be comma-separated.
+platforms | `null` (i.e., all platforms) | facebook, instagram, reddit, twitter, vine | The platforms from which to retrieve posts. This value can be comma-separated.
 searchTerm | `null` | Any string | Returns only posts that match this search term. Terms AND automatically. Separate with commas for OR, use quotes for phrases. E.g. CrowdTangle API -> AND. CrowdTangle, API -> OR. "CrowdTangle API" -> AND in that exact order.
 sortBy | `overperforming` | `date`, `interaction_rate`, `overperforming`, `total_interactions`, `underperforming` | The method by which to filter and order posts.
 startDate | `null`| - | The earliest date at which a post could be posted. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00). This must be before endDate. Timeframe and startDate are mutually exclusive; if both are passed, startDate will be preferred.
