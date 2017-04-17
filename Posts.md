@@ -28,7 +28,6 @@ The Response contains both a status code and a result. The status will always be
 <!-- https://api.crowdtangle.com/posts?token=TOKEN&listIds=235849&sortBy=custom -->
 ```
 {
-{
   "status": 200,
   "result": {
     "posts": [
