@@ -36,6 +36,7 @@ The Response contains both a status code and a result. The status will always be
         "platformId": "93625750491_10156590943270492",
         "platform": "Facebook",
         "date": "2016-02-09 15:00:00",
+        "updated": "2016-03-01 02:04:41",
         "type": "photo",
         "message": "Happy Birthday to #Phillies Wall of Famer John Kruk!",
         "expandedLinks": [
@@ -96,6 +97,7 @@ The Response contains both a status code and a result. The status will always be
         "platformId": "19614945368_10153444965190369",
         "platform": "Facebook",
         "date": "2016-01-10 18:00:00",
+        "date": "2017-04-13 03:02:50",
         "type": "native_video",
         "message": "My cats are always coming up with new, innovative ways to sit around.",
         "expandedLinks": [
@@ -195,6 +197,7 @@ The response contains a status code and a result. The result is an array of post
         "platformId": "47657117525_10154014482272526",
         "platform": "Facebook",
         "date": "2016-02-12 23:38:46",
+        "date": "2016-03-04 07:14:58",
         "type": "native_video",
         "message": "Draymond at Foot Locker for #NBAAllStarTO",
         "expandedLinks": [
