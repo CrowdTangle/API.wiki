@@ -203,9 +203,6 @@ The response contains a status code and a result. The result is an array of post
             "expanded": "https://www.facebook.com/warriors/videos/10154014482272526/"
           }
         ],
-        "expandedLinks": {
-          "https://www.facebook.com/warriors/videos/10154014482272526/": "https://www.facebook.com/warriors/videos/10154014482272526/"
-        },
         "link": "https://www.facebook.com/warriors/videos/10154014482272526/",
         "postUrl": "https://www.facebook.com/warriors/posts/10154014482272526",
         "subscriberCount": 6041837,
