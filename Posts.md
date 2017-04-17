@@ -82,10 +82,11 @@ The Response contains both a status code and a result. The status will always be
           "id": 992,
           "name": "Philadelphia Phillies",
           "handle": "Phillies",
-          "profileImage": "https://scontent.xx.fbcdn.net/hprofile-xtf1/v/t1.0-1/c2.0.50.50/p50x50/11071520_10155399073885492_8940408125488144001_n.jpg?oh=e495e3b2b84c0f5c5e1afdc14bcdeda2&oe=572FF388",
-          "subscriberCount": 1684278,
+          "profileImage": "https://scontent.xx.fbcdn.net/v/t1.0-1/p50x50/17554304_10158560861625492_845952810880537491_n.jpg?oh=79c8c102377f9cf19fafada807fcece4&oe=594D229D",
+          "subscriberCount": 1703396,
           "url": "https://www.facebook.com/93625750491",
           "platform": "Facebook",
+          "platformId": "93625750491",
           "verified": true
         }
       },
@@ -146,10 +147,11 @@ The Response contains both a status code and a result. The status will always be
           "id": 9083,
           "name": "Taylor Swift",
           "handle": "TaylorSwift",
-          "profileImage": "https://scontent.xx.fbcdn.net/hprofile-xap1/v/t1.0-1/p50x50/11150774_10153232704320369_3378858180737383272_n.jpg?oh=0d9a4e1405c00c62b897eaa65a14b485&oe=5760798E",
-          "subscriberCount": 74119961,
+          "profileImage": "https://scontent.xx.fbcdn.net/v/t1.0-1/p50x50/12998749_10153659625475369_5264917631114672817_n.jpg?oh=7675ec737f0b429cbf669b6584fe7ebe&oe=5985F4B9",
+          "subscriberCount": 74585525,
           "url": "https://www.facebook.com/19614945368",
           "platform": "Facebook",
+          "platformId": "19614945368",
           "verified": true
         }
       }
@@ -180,6 +182,7 @@ id | The ID of the post
 
 The response contains a status code and a result. The result is an array of posts containing a single [post](https://github.com/CrowdTangle/API/wiki/Post).
 
+<!-- https://api.crowdtangle.com/posts/1686762829?token=TOKEN -->
 ```
 {
   "status": 200,
@@ -191,6 +194,12 @@ The response contains a status code and a result. The result is an array of post
         "date": "2016-02-12 23:38:46",
         "type": "native_video",
         "message": "Draymond at Foot Locker for #NBAAllStarTO",
+        "expandedLinks": [
+          {
+            "original": "https://www.facebook.com/warriors/videos/10154014482272526/",
+            "expanded": "https://www.facebook.com/warriors/videos/10154014482272526/"
+          }
+        ],
         "expandedLinks": {
           "https://www.facebook.com/warriors/videos/10154014482272526/": "https://www.facebook.com/warriors/videos/10154014482272526/"
         },
@@ -215,24 +224,35 @@ The response contains a status code and a result. The result is an array of post
         ],
         "statistics": {
           "actual": {
-            "likeCount": 10706,
-            "shareCount": 460,
-            "commentCount": 5661
+            "likeCount": 25357,
+            "shareCount": 784,
+            "commentCount": 5947,
+            "loveCount": 0,
+            "wowCount": 0,
+            "hahaCount": 0,
+            "sadCount": 0,
+            "angryCount": 0
           },
           "expected": {
-            "likeCount": 8327,
-            "shareCount": 557,
-            "commentCount": 118
+          "likeCount": 28802,
+          "shareCount": 1740,
+          "commentCount": 322,
+          "loveCount": 0,
+          "wowCount": 0,
+          "hahaCount": 0,
+          "sadCount": 0,
+          "angryCount": 0
           }
         },
         "account": {
           "id": 19889,
           "name": "Golden State Warriors",
           "handle": "warriors",
-          "profileImage": "https://scontent.xx.fbcdn.net/hprofile-xlp1/v/t1.0-1/p50x50/12509575_10153943497772526_1753828545744411762_n.png?oh=751f89516902de613a3f8bf94f7c2517&oe=576777CC",
-          "subscriberCount": 6047962,
+          "profileImage": "https://scontent.xx.fbcdn.net/v/t1.0-1/p50x50/15032047_10154817793667526_7857226257301986739_n.jpg?oh=6e9e8a158198356e0556ba86eff9978c&oe=5990AE08",
+          "subscriberCount": 10646988,
           "url": "https://www.facebook.com/47657117525",
           "platform": "Facebook",
+          "platformId": "47657117525",
           "verified": true
         }
       }
