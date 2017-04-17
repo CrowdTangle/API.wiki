@@ -25,6 +25,7 @@ types | `null` (all) | `link`, `native_video`, `photo`, `status`, `tweet`, `vide
 
 The Response contains both a status code and a result. The status will always be 200 if there is no error. The result contains an array of [post objects](https://github.com/CrowdTangle/API/wiki/Post) and a [pagination object](https://github.com/CrowdTangle/API/wiki/Pagination) with URLs for both the next and previous page, if they exist. Below is an example response. 
 
+<!-- https://api.crowdtangle.com/posts?token=TOKEN&startDate=2016-02-09T15:00:00&endDate=2016-02-09T15:00:01&listIds=76094 -->
 ```
 {
   "status": 200,
@@ -213,6 +214,3 @@ The response contains a status code and a result. The result is an array of post
   }
 }
 ``` 
-
-
-<!-- comment -->
