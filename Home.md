@@ -25,8 +25,10 @@ All requests to the CrowdTangle API are made via GET to `https://api.crowdtangle
 Below are the available endpoints:
 
 ##### [GET /posts](https://github.com/CrowdTangle/API/wiki/Posts)
+##### [GET /posts/search](https://github.com/CrowdTangle/API/wiki/Search)
 ##### [GET /leaderboard](https://github.com/CrowdTangle/API/wiki/Leaderboard)
 ##### [GET /links](https://github.com/CrowdTangle/API/wiki/Links)
+##### [GET /lists](https://github.com/CrowdTangle/API/wiki/Lists)
 
 Happy coding!
  
