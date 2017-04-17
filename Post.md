@@ -17,6 +17,7 @@ link | string | An external URL that the post links to, if available. (Facebook 
 media | array of [media](#media) | An array of available media for the post.
 message | text | The user-submitted text on a post.
 platform | enum (facebook, instagram, reddit, twitter, vine) | The platform on which the post was posted. E.g., Facebook, Twitter, Reddit, etc.
+platformId | string | The platform's ID for the post.
 postUrl | string | The URL to access the post on its platform.
 score | double | The score of a post as measured by the request. E.g. it will represent the overperforming score if the request `sortBy` specifies `overperforming`, the interaction rate if the request specifies `interaction_rate`, etc.
 statistics | [Statistics](#statistics) | Performance metrics associated with the post. 
