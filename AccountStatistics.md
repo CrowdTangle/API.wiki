@@ -6,7 +6,7 @@ An AccountStatistics object represents the aggregate statistics of an [account](
 
 Property | Type | Description 
 ---------|------|-------------
-account | [account](https://github.com/CrowdTangle/API/wiki/Account) | The account with which the statistics are concerned.
+account | [account](https://github.com/CrowdTangle/API/wiki/Account) | Details about the account not related to statistics.
 breakdown | Map&lt;String, [StatisticSet](https://github.com/CrowdTangle/API/wiki/AccountStatistics#StatisticSet)&gt; | A StatisticSet for each type of [post](https://github.com/CrowdTangle/API/wiki/Post) the account posted. E.g. photo, video, etc.
 subscriberData | [SubscriberData](https://github.com/CrowdTangle/API/wiki/AccountStatistics#SubscriberData) | The subscriberCounts relevant to the date range requested.
 summary | [StatisticSet](https://github.com/CrowdTangle/API/wiki/AccountStatistics#StatisticSet) | An aggregate StatisticSet of the `breakdown`.
