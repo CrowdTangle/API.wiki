@@ -36,59 +36,80 @@ verifiedOnly | `false` | - | Limit results to verified accounts only. Note, this
 
 The Response contains both a status code and a result. The status will always be 200 if there is no error. The result contains an array of [post objects](https://github.com/CrowdTangle/API/wiki/Post) and a [pagination object](https://github.com/CrowdTangle/API/wiki/Pagination) with URLs for both the next and previous page, if they exist. Below is an example response. 
 
+<!-- https://api.crowdtangle.com/posts/2013897106?token=TOKEN -->
 ```
 {
-  status: 200,
-  result: {
-    posts: [
+  "status": 200,
+  "result": {
+    "posts": [
       {
-        id: 1951774833,
-        platform: "Facebook",
-        date: "2016-03-17 08:31:26",
-        type: "photo",
-        message: "Can we get 300 Likes for LeBron James ?!",
-        expandedLinks: {
-          https: //www.facebook.com/435052573282473/photos/a.435184966602567.1073741828.435052573282473/934939903293735/?type=3: "https://www.facebook.com/435052573282473/photos/a.435184966602567.1073741828.435052573282473/934939903293735/?type=3"
-        },
-        link: "https://www.facebook.com/435052573282473/photos/a.435184966602567.1073741828.435052573282473/934939903293735/?type=3",
-        postUrl: "https://www.facebook.com/435052573282473/posts/934939903293735",
-        subscriberCount: 270760,
-        score: 1.539484621778886,
-        media: [
+        "id": 2013897106,
+        "platformId:" "8245623462_10153874455838463",
+        "platform": "Facebook",
+        "date": "2016-03-24 00:47:16",
+        "updated": "2017-04-14 22:35:20",
+        "type": "native_video",
+        "message": "LeBron James with a monster first half of highlights for the Cleveland Cavaliers!",
+        "expandedLinks": [
           {
-            type: "photo",
-            url: "https://scontent.xx.fbcdn.net/hphotos-xla1/v/t1.0-9/10426728_934939903293735_3740504703489591874_n.jpg?oh=0c3eed0dec21ea653378cbf15aca4297&oe=57544E0D",
-            height: 600,
-            width: 421,
-            full: "https://scontent.xx.fbcdn.net/hphotos-xla1/v/t1.0-9/10426728_934939903293735_3740504703489591874_n.jpg?oh=0c3eed0dec21ea653378cbf15aca4297&oe=57544E0D"
+            "original": "https://www.facebook.com/nba/videos/10153874455838463/",
+            "expanded": "https://www.facebook.com/nba/videos/10153874455838463/"
           }
         ],
-        statistics: {
-          actual: {
-            likeCount: 1837,
-            shareCount: 11,
-            commentCount: 4
+        "link": "https://www.facebook.com/nba/videos/10153874455838463/",
+        "postUrl": "https://www.facebook.com/nba/posts/10153874455838463",
+        "subscriberCount": 29215226,
+        "score": 2.1423105540938283,
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.xx.fbcdn.net/hvideo-xpl1/v/t42.1790-2/12900635_575435455966516_2042072092_n.mp4?efg=eyJybHIiOjg1OCwicmxhIjo1ODMsInZlbmNvZGVfdGFnIjoic3ZlX3NkIn0%3D&rl=858&vabr=477&oh=9517d83ef9989d118408c1b40547a4c5&oe=56F5BE01",
+            "height": 0,
+            "width": 0
           },
-          expected: {
-            likeCount: 1159,
-            shareCount: 35,
-            commentCount: 9
+          {
+            "type": "photo",
+            "url": "https://fb-s-b-a.akamaihd.net/h-ak-xft1/v/t15.0-10/s720x720/1067455_10153874459148463_1224669207_n.jpg?_nc_log=1&oh=5bc266c40ec589e72a57b24071e9a44b&oe=599922AE&__gda__=1501402904_1d6cde9fa2fd961836fb3d837c5e9f47",
+            "height": 405,
+            "width": 720,
+            "full": "https://scontent.xx.fbcdn.net/hvthumb-xfp1/v/t15.0-10/s720x720/1067455_10153874459148463_1224669207_n.jpg?oh=9ee5128ce31229fde1a2afb313775581&oe=5796F9AE"
+          }
+        ],
+        "statistics": {
+          "actual": {
+            "likeCount": 43511,
+            "shareCount": 2913,
+            "commentCount": 770,
+            "loveCount": 542,
+            "wowCount": 886,
+            "hahaCount": 67,
+            "sadCount": 5,
+            "angryCount": 4
+          },
+          "expected": {
+          "likeCount": 15442,
+          "shareCount": 696,
+          "commentCount": 261,
+          "loveCount": 359,
+          "wowCount": 296,
+          "hahaCount": 35,
+          "sadCount": 5,
+          "angryCount": 5
           }
         },
-        account: {
-          id: 55704,
-          name: "Lebron James 23",
-          profileImage: "https://scontent.xx.fbcdn.net/hprofile-prn2/v/t1.0-1/p50x50/10348534_690303344424060_3074299181358259124_n.jpg?oh=27f1f43d4a12a335d5ac4db46fd38ab4&oe=57907BBE",
-          subscriberCount: 270760,
-          url: "https://www.facebook.com/435052573282473",
-          platform: "Facebook",
-          verified: false
+        "account": {
+          "id": 13509,
+          "name": "NBA",
+          "handle": "nba",
+          "profileImage": "https://scontent.xx.fbcdn.net/v/t1.0-1/p50x50/14702298_10154466099813463_299662269705201551_n.jpg?oh=64e2c4cb2649e9596bf78faee8e1ff67&oe=59971989",
+          "subscriberCount": 32956182,
+          "url": "https://www.facebook.com/8245623462",
+          "platform": "Facebook",
+          "platformId": "8245623462",
+          "verified": true
         }
       }
-    ],
-    pagination: {
-      nextPage: "https://api.crowdtangle.com/posts/search?token=[your-token-here]&sortBy=overperforming&endDate=2016-03-17T14:00&startDate=2016-03-17T08:00:31&verifiedOnly=true&searchTerm=lebron%20james&count=1&offset=1"
-    }
+    ]
   }
 }
 ```
