@@ -17,18 +17,23 @@ Aggregate data for the account in question. Includes basic metrics (likeCount, c
 
 Property | Type | Description
 ---------|------|--------------
+angryCount | int | Total number of angrys.
 commentCount | int | Total number of comments.
 favoriteCount | int | Total number of favorites.
+hahaCount | int | Total number of hahas.
 interactionRate | double | The interactionRate for the given aggregation. 
 likeCount| int | Total number of likes for given aggregation.
 loopCount | int | Total number of loops.
+loveCount | int | Total number of loves.
 postCount | int | Total number of posts posted for the given aggregation.
 repostCount | int | Total number of reposts.
 retweetCount | int | Total number of retweets.
+sadCount | int | Total number of sads.
 shareCount | int | Total number of shares.
 totalInteractionCount | int | The sum of the individual metric counts. E.g., likeCount + shareCount + commentCount.
 upCount | int | Total number of upvotes.
 viewCount | int | Total number of views.
+wowCount | int | Total number of wows.
 
 ### <a name="SubscriberData"></a>SubscriberData
 
