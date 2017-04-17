@@ -25,8 +25,9 @@ types | `null` (all) | `link`, `native_video`, `photo`, `status`, `tweet`, `vide
 
 The Response contains both a status code and a result. The status will always be 200 if there is no error. The result contains an array of [post objects](https://github.com/CrowdTangle/API/wiki/Post) and a [pagination object](https://github.com/CrowdTangle/API/wiki/Pagination) with URLs for both the next and previous page, if they exist. Below is an example response. 
 
-<!-- https://api.crowdtangle.com/posts?token=TOKEN&startDate=2016-02-09T15:00:00&endDate=2016-02-09T15:00:01&listIds=76094 -->
+<!-- https://api.crowdtangle.com/posts?token=TOKEN&listIds=235849&sortBy=custom -->
 ```
+{
 {
   "status": 200,
   "result": {
@@ -37,9 +38,12 @@ The Response contains both a status code and a result. The status will always be
         "date": "2016-02-09 15:00:00",
         "type": "photo",
         "message": "Happy Birthday to #Phillies Wall of Famer John Kruk!",
-        "expandedLinks": {
-          "https://www.facebook.com/Phillies/photos/a.188899285491.269976.93625750491/10156590943270492/?type=3": "https://www.facebook.com/Phillies/photos/a.188899285491.269976.93625750491/10156590943270492/?type=3"
-        },
+        "expandedLinks": [
+          {
+            "original": "https://www.facebook.com/Phillies/photos/a.188899285491.269976.93625750491/10156590943270492/?type=3",
+            "expanded": "https://www.facebook.com/Phillies/photos/a.188899285491.269976.93625750491/10156590943270492/?type=3"
+          }
+        ],
         "link": "https://www.facebook.com/Phillies/photos/a.188899285491.269976.93625750491/10156590943270492/?type=3",
         "postUrl": "https://www.facebook.com/Phillies/posts/10156590943270492",
         "subscriberCount": 1684347,
@@ -55,14 +59,24 @@ The Response contains both a status code and a result. The status will always be
         ],
         "statistics": {
           "actual": {
-            "likeCount": 11467,
-            "shareCount": 1202,
-            "commentCount": 465
+            "likeCount": 11475,
+            "shareCount": 1197,
+            "commentCount": 465,
+            "loveCount": 0,
+            "wowCount": 0,
+            "hahaCount": 0,
+            "sadCount": 0,
+            "angryCount": 0
           },
           "expected": {
-            "likeCount": 1341,
-            "shareCount": 109,
-            "commentCount": 53
+            "likeCount": 1966,
+            "shareCount": 160,
+            "commentCount": 80,
+            "loveCount": 0,
+            "wowCount": 0,
+            "hahaCount": 0,
+            "sadCount": 0,
+            "angryCount": 0
           }
         },
         "account": {
@@ -82,9 +96,12 @@ The Response contains both a status code and a result. The status will always be
         "date": "2016-01-10 18:00:00",
         "type": "native_video",
         "message": "My cats are always coming up with new, innovative ways to sit around.",
-        "expandedLinks": {
-          "https://www.facebook.com/TaylorSwift/videos/10153444965190369/": "https://www.facebook.com/TaylorSwift/videos/10153444965190369/"
-        },
+        "expandedLinks": [
+          {
+            "original": "https://www.facebook.com/TaylorSwift/videos/10153444965190369/",
+            "expanded": "https://www.facebook.com/TaylorSwift/videos/10153444965190369/"
+          }
+        ],
         "link": "https://www.facebook.com/TaylorSwift/videos/10153444965190369/",
         "postUrl": "https://www.facebook.com/TaylorSwift/posts/10153444966305369",
         "subscriberCount": 73987186,
@@ -106,14 +123,24 @@ The Response contains both a status code and a result. The status will always be
         ],
         "statistics": {
           "actual": {
-            "likeCount": 292702,
-            "shareCount": 15414,
-            "commentCount": 12828
+            "likeCount": 311401,
+            "shareCount": 29805,
+            "commentCount": 13871,
+            "loveCount": 2225,
+            "wowCount": 50,
+            "hahaCount": 1168,
+            "sadCount": 4,
+            "angryCount": 10
           },
           "expected": {
-            "likeCount": 156596,
-            "shareCount": 4421,
-            "commentCount": 3463
+            "likeCount": 141778,
+            "shareCount": 4693,
+            "commentCount": 3434,
+            "loveCount": 13820,
+            "wowCount": 609,
+            "hahaCount": 239,
+            "sadCount": 24,
+            "angryCount": 49
           }
         },
         "account": {
