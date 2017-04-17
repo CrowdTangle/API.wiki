@@ -23,6 +23,7 @@ startDate | One day earlier than `endDate` | - | The startDate of the leaderboar
 
 The Response contains both a status code and a result. The status will always be 200 if there is no error. The result contains an array of [accountStatistics objects](https://github.com/CrowdTangle/API/wiki/AccountStatistics) and a [pagination object](https://github.com/CrowdTangle/API/wiki/Pagination) with URLs for both the next and previous pages, if they exist. Below is an example response. 
 
+<!-- https://api.crowdtangle.com/leaderboard?token=TOKEN&listId=141320 -->
 ```
 {
   "status": 200,
@@ -33,10 +34,11 @@ The Response contains both a status code and a result. The status will always be
           "id": 4991,
           "name": "The Gregory Brothers",
           "handle": "gregorybrothers",
-          "profileImage": "https://scontent.xx.fbcdn.net/hprofile-xpa1/v/t1.0-1/p50x50/941740_10151612443924284_2129698880_n.jpg?oh=92f384e2853bda529f23763f45262a15&oe=573309A9",
-          "subscriberCount": 157691,
+          "profileImage": "https://scontent.xx.fbcdn.net/v/t1.0-1/p50x50/941740_10151612443924284_2129698880_n.jpg?oh=669966ae58b992d82c1d0105295f09b4&oe=59844CA9",
+          "subscriberCount": 179544,
           "url": "https://www.facebook.com/46060559283",
           "platform": "Facebook",
+          "platformId": "46060559283",
           "verified": true
         },
         "summary": {
@@ -66,14 +68,11 @@ The Response contains both a status code and a result. The status will always be
           }
         },
         "subscriberData": {
-          "initialCount": 157566,
-          "finalCount": 157691
+          "initialCount": 179543,
+          "finalCount": 179545
         }
       }
-    ],
-    "pagination": {
-      "previousPage": "https://api.crowdtangle.com/leaderboard?token=[your-token-here]&startDate=2016-02-10&order=desc&sort=total_interactions&count=1&listId=28763&offset=6"
-    }
+    ]
   }
 }
 ```
