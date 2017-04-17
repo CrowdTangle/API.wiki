@@ -33,6 +33,7 @@ The Response contains both a status code and a result. The status will always be
     "posts": [
       {
         "id": 1662400672,
+        "platformId": "93625750491_10156590943270492",
         "platform": "Facebook",
         "date": "2016-02-09 15:00:00",
         "type": "photo",
@@ -92,6 +93,7 @@ The Response contains both a status code and a result. The status will always be
       },
       {
         "id": 1420254373,
+        "platformId": "19614945368_10153444965190369",
         "platform": "Facebook",
         "date": "2016-01-10 18:00:00",
         "type": "native_video",
@@ -190,6 +192,7 @@ The response contains a status code and a result. The result is an array of post
     "posts": [
       {
         "id": 1686762829,
+        "platformId": "47657117525_10154014482272526",
         "platform": "Facebook",
         "date": "2016-02-12 23:38:46",
         "type": "native_video",
