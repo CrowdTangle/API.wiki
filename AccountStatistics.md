@@ -21,7 +21,7 @@ angryCount | int | Total number of angrys.
 commentCount | int | Total number of comments.
 favoriteCount | int | Total number of favorites.
 hahaCount | int | Total number of hahas.
-interactionRate | double | The interactionRate for the given aggregation. This is provided at a percentage. E.g. An `interactionRate` of 1.324 is 1.32%, not 132%.
+interactionRate | double | The interactionRate for the given aggregation. This is provided at a percentage. E.g., An `interactionRate` of 1.324 is 1.32%, not 132%.
 likeCount| int | Total number of likes for given aggregation.
 loopCount | int | Total number of loops.
 loveCount | int | Total number of loves.
