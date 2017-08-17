@@ -4,7 +4,7 @@ Retrieve a set of posts for the given parameters.
 
 #### Endpoint 
 
-`GET http://api.crowdtangle.com/posts`
+`GET https://api.crowdtangle.com/posts`
 
 #### Parameters
 
