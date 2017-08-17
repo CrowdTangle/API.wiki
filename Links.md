@@ -4,7 +4,7 @@ Retrieve a set of posts matching a certain link. This will return up to 100 post
 
 #### Endpoint 
 
-`GET http://api.crowdtangle.com/links`
+`GET https://api.crowdtangle.com/links`
 
 #### Parameters
 
