@@ -4,7 +4,7 @@ Retrieve the lists, saved searches and saved post lists of the dashboard associa
 
 #### Endpoint 
 
-`GET http://api.crowdtangle.com/lists`
+`GET https://api.crowdtangle.com/lists`
 
 #### Parameters
 
