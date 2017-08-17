@@ -6,7 +6,7 @@ Retrieve a set of posts for the given parameters and search terms. This endpoint
 
 #### Endpoint 
 
-`GET http://api.crowdtangle.com/posts/search`
+`GET https://api.crowdtangle.com/posts/search`
 
 #### Parameters
 
