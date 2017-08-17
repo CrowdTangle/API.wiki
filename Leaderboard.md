@@ -4,7 +4,7 @@ Retrieves leaderboard data for a certain list or set of accounts.
 
 #### Endpoint 
 
-`GET http://api.crowdtangle.com/leaderboard`
+`GET https://api.crowdtangle.com/leaderboard`
 
 #### Parameters
 
