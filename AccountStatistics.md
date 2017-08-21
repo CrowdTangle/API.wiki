@@ -43,3 +43,4 @@ Property | Type | Description
 ---------|------|--------------
 finalCount | int | The number of the subscribers the account had at the end of the date range. 
 initialCount | int | The number of subscribers the account had at the start of the date range.
+notes | String | Text notes: Counts may or may not be available for selected date ranges based on when the account was added to CrowdTangle and we started tracking it.  If initialCount or finalCount is 0, it is very likely we just were not tracking the page at that time, this can be confirmed by referencing the notes section which could look like this: "No subscriberCount available for beginning of time range."  If the note section is present at all, any calculation made with subscriberCount data will probably be inaccurate.
