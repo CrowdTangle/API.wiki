@@ -70,7 +70,7 @@ The Response contains both a status code and a result. The status will always be
         "subscriberData": {
           "initialCount": 179543,
           "finalCount": 179545,
-          "notes": "Important!  See below"
+          "notes": "Something important you should definitely know"
         }
       }
     ]
