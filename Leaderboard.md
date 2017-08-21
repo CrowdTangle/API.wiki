@@ -69,10 +69,14 @@ The Response contains both a status code and a result. The status will always be
         },
         "subscriberData": {
           "initialCount": 179543,
-          "finalCount": 179545
+          "finalCount": 179545,
+          "notes": "Important!  See below"
         }
       }
     ]
   }
 }
 ```
+
+Important Notes:
+* subscriberData: counts may or may not be available for selected date ranges based on when the account was added to CrowdTangle and we started tracking it.  If initialCount or finalCount is 0, it is very likely we just were not tracking the page at that time, this can be confirmed by referencing the notes section which could look like this: "No subscriberCount available for beginning of time range."  If the note section is present at all, any calculation made with subscriberCount data will probably be inaccurate.
