@@ -6,6 +6,7 @@
 - [/leaderboard](https://github.com/CrowdTangle/API/wiki/Leaderboard)
 - [/links](https://github.com/CrowdTangle/API/wiki/Links)
 - [/lists](https://github.com/CrowdTangle/API/wiki/lists)
+- [/lists/:listId/accounts](https://github.com/CrowdTangle/API/wiki/lists/accounts)
 
 ### Objects
  - [Account](https://github.com/CrowdTangle/API/wiki/Account)
