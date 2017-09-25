@@ -1,6 +1,6 @@
 ## GET /lists/:listId/accounts
 
-Retrieve the accounts for a given list. Accounts may
+Retrieve the accounts for a given list. Accounts may only be retrieved for [lists](https://github.com/CrowdTangle/API/wiki/List) of type `LIST`. As saved searches and saved posts do not have associated accounts.
 
 #### Endpoint 
 
@@ -17,7 +17,7 @@ listId | `null` | N/A | The id of the list for which to retrieve accounts. This 
 
 #### Response
 
-The Response contains both a status code and a result. The status will always be 200 if there is no error. The result contains an array of account objects as well as pagination.
+The Response contains both a status code and a result. The status will always be 200 if there is no error. The result contains an array of [account](https://github.com/CrowdTangle/API/wiki/Account) objects as well as pagination.
 
 ```
 {
