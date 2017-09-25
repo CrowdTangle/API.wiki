@@ -48,7 +48,7 @@ The Response contains both a status code and a result. The status will always be
       },
     ],
     pagination: {
-      nextPage: "https://api.crowdtangle.com/lists/322155/accounts?token=<token>&count=10&offset=10"
+      nextPage: "https://api.crowdtangle.com/lists/<the listId>/accounts?token=<token>&count=10&offset=10"
     }
   }
 }
