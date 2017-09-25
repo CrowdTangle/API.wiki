@@ -1,6 +1,6 @@
 ## GET /lists/:listId/accounts
 
-Retrieve the accounts for a given list. Accounts may only be retrieved for [lists](https://github.com/CrowdTangle/API/wiki/List) of type `LIST`. As saved searches and saved posts do not have associated accounts.
+Retrieve the accounts for a given list. Accounts may only be retrieved for [lists](https://github.com/CrowdTangle/API/wiki/List) of type `LIST`, as saved searches and saved posts do not have associated accounts.
 
 #### Endpoint 
 
@@ -12,7 +12,7 @@ Retrieve the accounts for a given list. Accounts may only be retrieved for [list
 Parameter | Default | Options | Description 
 ----------|---------|---------|-------------
 count | `10` | `1-100` | The number of accounts to return.
-offset | `0` | `> 0` | The number of accounts to offset (generally used for pagination). Pagination links will also be provided in the response.
+offset | `0` | `>= 0` | The number of accounts to offset (generally used for pagination). Pagination links will also be provided in the response.
 listId | `null` | N/A | The id of the list for which to retrieve accounts. This is provided as a path variable in the URL.
 
 #### Response
