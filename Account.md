@@ -2,6 +2,8 @@
 
 An Account Object represents a page, account or user on a given platform. See examples in [/posts](https://github.com/CrowdTangle/API/wiki/Posts).
 
+*NOTE: Twitter's [Developer Policy](https://developer.twitter.com/en/developer-terms/agreement-and-policy) mandates that we transmit nothing via the API but Tweet IDs or User IDs, so any Twitter fields that do not meet that policy are blank or removed. To reconstruct tweets or users, you must make API calls to Twitter with the data you get back.*
+
 #### Properties
 
 Property | Type | Descriptions
