@@ -23,6 +23,8 @@ startDate | One day earlier than `endDate` | - | The startDate of the leaderboar
 
 The Response contains both a status code and a result. The status will always be 200 if there is no error. The result contains an array of [accountStatistics objects](https://github.com/CrowdTangle/API/wiki/AccountStatistics) and a [pagination object](https://github.com/CrowdTangle/API/wiki/Pagination) with URLs for both the next and previous pages, if they exist. Below is an example response. 
 
+*Note: Twitter responses will return differently. See [Post documentation](https://github.com/CrowdTangle/API/wiki/Post) for details.*
+
 <!-- https://api.crowdtangle.com/leaderboard?token=TOKEN&listId=141320 -->
 ```
 {
