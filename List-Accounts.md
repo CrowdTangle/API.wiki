@@ -19,6 +19,8 @@ listId | `null` | N/A | The id of the list for which to retrieve accounts. This 
 
 The Response contains both a status code and a result. The status will always be 200 if there is no error. The result contains an array of [account](https://github.com/CrowdTangle/API/wiki/Account) objects as well as pagination.
 
+*Note: Twitter responses will return differently. See [Account documentation](https://github.com/CrowdTangle/API/wiki/Account) for details.*
+
 ```
 {
   status: 200,
