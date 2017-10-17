@@ -26,7 +26,7 @@ weightAngry, weightComment, weightHaha, weightLike, weightLoop, weightLove, weig
 
 The Response contains both a status code and a result. The status will always be 200 if there is no error. The result contains an array of [post objects](https://github.com/CrowdTangle/API/wiki/Post) and a [pagination object](https://github.com/CrowdTangle/API/wiki/Pagination) with URLs for both the next and previous page, if they exist. Below is an example response. 
 
-Note: Twitter responses will return differently. See [Post documentation](https://github.com/CrowdTangle/API/wiki/Post) for details.
+*Note: Twitter responses will return differently. See [Post documentation](https://github.com/CrowdTangle/API/wiki/Post) for details.*
 
 <!-- https://api.crowdtangle.com/posts?token=TOKEN&listIds=235849&sortBy=custom -->
 ```
@@ -189,7 +189,7 @@ id | The ID of the post
 
 The response contains a status code and a result. The result is an array of posts containing a single [post](https://github.com/CrowdTangle/API/wiki/Post).
 
-Note: Twitter responses will return differently. See [Post documentation](https://github.com/CrowdTangle/API/wiki/Post) for details.
+*Note: Twitter responses will return differently. See [Post documentation](https://github.com/CrowdTangle/API/wiki/Post) for details.*
 
 <!-- https://api.crowdtangle.com/posts/1686762829?token=TOKEN -->
 ```
