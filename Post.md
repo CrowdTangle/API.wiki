@@ -1,7 +1,7 @@
 ### Post
 A post object represents a single post from any of the supported platforms (e.g., Facebook, Instagram). All posts also contain an [account object](https://github.com/CrowdTangle/API/wiki/Account). Below are the properties of a post. See examples in [/posts](https://github.com/CrowdTangle/API/wiki/Posts).
 
-NOTE: Twitter's Developer Policy mandates that we not split apart tweets, so some fields may be blank or not exist. 
+NOTE: Twitter's [Developer Policy](https://developer.twitter.com/en/developer-terms/agreement-and-policy) mandates that we only transmit Tweet or User IDs via the API, so any fields that do not meet that policy are blank or removed.
 
 #### Properties
 
