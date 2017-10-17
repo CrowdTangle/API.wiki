@@ -21,3 +21,5 @@ sortBy | `date` | `subscriber_count`,`total_interactions` | The method by which 
 #### Response
 
 This returns the same response as [/posts](https://github.com/CrowdTangle/API/wiki/Posts). There is no option for pagination on a links request. 
+
+*Note: Twitter responses will return differently. See [Post documentation](https://github.com/CrowdTangle/API/wiki/Post) for details.*
