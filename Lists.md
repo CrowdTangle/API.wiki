@@ -14,6 +14,8 @@ This endpoint accepts no parameters other than the token.
 
 The Response contains both a status code and a result. The status will always be 200 if there is no error. The result contains an array of list objects. 
 
+*Note: Twitter responses will return differently. See [Account documentation](https://github.com/CrowdTangle/API/wiki/Account) for details.*
+
 ```
 {
     status: 200,
