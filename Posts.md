@@ -170,13 +170,13 @@ The Response contains both a status code and a result. The status will always be
 }
 ```
 
-## GET /posts/:id
+## GET /post/:id
 
-Retrieves a specific post.
+Retrieves a specific post. There are two versions of this endpoint, depending upon what you need. Both return the same data.
 
 #### Endpoint 
 
-`GET http://api.crowdtangle.com/posts/:id`
+`GET http://api.crowdtangle.com/post/:id`
 
 #### Parameters
 
@@ -185,6 +185,15 @@ Parameter | Description
 id | The ID of the post on its platform. This is provided as a path variable in the URL.
 account | The slug or ID of the posting account on its platform. This is required for Twitter and Reddit, ignored for Facebook and Instagram (whose post IDs contain the account's ID).
 
+#### Endpoint 
+
+`GET http://api.crowdtangle.com/ctpost/:id`
+
+#### Parameters
+
+Parameter | Description
+----------|-------------
+id | The CrowdTangle ID of the post. This is provided as a path variable in the URL.
 
 #### Response
 
