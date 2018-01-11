@@ -182,7 +182,8 @@ Retrieves a specific post.
 
 Parameter | Description
 ----------|-------------
-id | The ID of the post
+id | The ID of the post on its platform. This is provided as a path variable in the URL.
+account | The slug or ID of the posting account on its platform. This is required for Twitter and Reddit, ignored for Facebook and Instagram (whose post IDs contain the account's ID).
 
 
 #### Response
