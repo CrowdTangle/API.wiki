@@ -182,7 +182,7 @@ Retrieves a specific post. There are two versions of this endpoint, depending up
 
 Parameter | Description
 ----------|-------------
-id | The ID of the post on its platform. This is provided as a path variable in the URL.
+id | The ID of the post on its platform. This is provided as a path variable in the URL. For Facebook and Instagram, requires the full [number]_[number] ID format.
 account | The slug or ID of the posting account on its platform. This is required for Twitter and Reddit, ignored for Facebook and Instagram (where a post ID contain the account's ID).
 
 #### Endpoint - CrowdTangle ID
