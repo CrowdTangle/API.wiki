@@ -17,7 +17,6 @@ curl "https://api.crowdtangle.com/posts"
 curl "https://api.crowdtangle.com/posts?token=your-api-token"
 ```
 
-
 #### Making a Request
 
 All requests to the CrowdTangle API are made via GET to `https://api.crowdtangle.com/`. You must use https.
