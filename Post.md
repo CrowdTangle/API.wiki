@@ -8,6 +8,7 @@ A post object represents a single post from any of the supported platforms (e.g.
 Property | Type | Description 
 ---------|------|-------------
 account | [Account](https://github.com/CrowdTangle/API/wiki/Account) | See [account](https://github.com/CrowdTangle/API/wiki/Account).
+brandedContentSponsor | [Account](https://github.com/CrowdTangle/API/wiki/Account) | See [account](https://github.com/CrowdTangle/API/wiki/Account).  This field is only present for Facebook Page posts where there is a sponsoring Page.
 caption | text | The caption to a photo, if available.
 date | date ("yyyy&#8209;mm&#8209;dd&nbsp;hh:mm:ss") | The date and time the post was published. Time zone is UTC.
 description | text | Further details, if available. Associated with links or images across different platforms.
