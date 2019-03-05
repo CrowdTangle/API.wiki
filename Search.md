@@ -16,12 +16,12 @@ and | `null` | - | An AND term that is added to the search query. For instance, 
 count | `10` | `1-100` | The number of posts to return.
 endDate | now | - | The latest date at which a post could be posted. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00).
 inAccountIds | null | - |A comma-separated list of the IDs of accounts to search within. 
-inListIds | null | - | A comma-separated list of the IDs of lists or saved searches to search within. 
+inListIds | null | - | A comma-separated list of the IDs of lists to search within. 
 minInteractions | `0` | `> 0` | If set, will exclude posts with total interactions below this threshold.
 minSubscriberCount | `0` | `> 0` | The minimum number of subscribers an account must have to be included in the search results. 
 not | `null` | - | A corollary to `and`, `not` will exclude all posts matching this word. 
 notInAccountIds | null | - |A comma-separated list of the IDs of accounts to exclude. This behaves the same as notInListIds, except with specific accounts. 
-notInListIds | null | - |  A comma-separated list of the the IDs of lists or saved searches to exclude from results. For instance, if don't want to see news outlet mentions of your search term, 'Lebron James,' you could exclude your sports publishers list.
+notInListIds | null | - |  A comma-separated list of the the IDs of lists to exclude from results. For instance, if don't want to see news outlet mentions of your search term, 'Lebron James,' you could exclude your sports publishers list.
 notInTitle | `null` | - | Exclude all posts whose _account_ title matches this term. E.g. search for "CrowdTangle" but ignore any accounts that include the word "CrowdTangle" to see what other accounts are posting.
 offset | `0` | `> 0` | The number of posts to offset (generally used for pagination). Pagination links will also be provided in the response.
 platforms | `null` (i.e., all platforms) | facebook, instagram, reddit, twitter | The platforms from which to retrieve posts. This value can be comma-separated.
