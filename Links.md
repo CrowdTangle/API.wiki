@@ -8,6 +8,8 @@ Retrieve a set of posts matching a certain link. This will return up to 100 post
 
 #### Parameters
 
+Note: **Please use startDate!** Our system works much more quickly (and with less strain on the system) when it only has to search a subset of dates for your data. If you're looking only for posts in 2019, put in a startDate of 2019-01-01 and our system will know it can ignore years' worth of data. If the URL you're interested in was published yesterday, put that in and it will return very quickly! We're not making startDate mandatory, but please strongly consider using it!
+
 Parameter | Default | Options | Description 
 ----------|---------|---------|-------------
 count | 100 | 1 - 100 | The number of posts to return.
