@@ -12,6 +12,7 @@ Retrieve a set of posts for the given parameters and search terms. This endpoint
 
 Parameter | Default | Options | Description 
 ----------|---------|---------|-------------
+Note: Please use startDate! Our system works much more quickly (and with less strain on the system) when it only has to search a subset of dates for your data. If you're looking only for posts in 2019, put in a startDate of 2019-01-01 and our system will know it can ignore years' worth of data. If the post came out yesterday, put that in and it will return very quickly! We're not making startDate mandatory, but please strongly consider using it!
 and | `null` | - | An AND term that is added to the search query. For instance, if your `searchTerm` is 'lebron james, steph curry' and your `and` term is 'GOAT,' the posts must match ('lebron james' AND 'GOAT') OR ('steph curry' AND 'GOAT')
 count | `10` | `1-100` | The number of posts to return.
 endDate | now | - | The latest date at which a post could be posted. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00).
