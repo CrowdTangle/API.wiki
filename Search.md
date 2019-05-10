@@ -10,7 +10,7 @@ Retrieve a set of posts for the given parameters and search terms. This endpoint
 
 #### Parameters
 
-Note: **Please use startDate!** Our system works much more quickly (and with less strain on the system) when it only has to search a subset of dates for your data. If you're looking only for posts in 2019, put in a startDate of 2019-01-01 and our system will know it can ignore years' worth of data. If the post came out yesterday, put that in and it will return very quickly! We're not making startDate mandatory, but please strongly consider using it!
+Note: **Please use startDate!** Our system works much more quickly (and with less strain on the system) when it only has to search a subset of dates for your data. If you're looking only for posts in 2019, put in a startDate of 2019-01-01 and our system will know it can ignore years' worth of data. If event you're interested in happened yesterday, put that in and it will return very quickly! We're not making startDate mandatory, but please strongly consider using it!
 
 Parameter | Default | Options | Description 
 ----------|---------|---------|-------------
