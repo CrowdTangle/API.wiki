@@ -34,7 +34,6 @@ sadCount | int | Total number of sads.
 shareCount | int | Total number of shares.
 totalInteractionCount | int | The sum of the individual metric counts. E.g., likeCount + shareCount + commentCount.
 upCount | int | Total number of upvotes.
-viewCount | int | Total number of views.
 wowCount | int | Total number of wows.
 
 ### <a name="SubscriberData"></a>SubscriberData
