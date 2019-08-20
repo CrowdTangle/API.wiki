@@ -15,8 +15,8 @@ count | `50` | `1-100` | The number of [AccountStatistics](https://github.com/Cr
 endDate | now | - | The endDate of the leaderboard range.  Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00).
 listId | 0 (i.e. the entire dashboard) | - | The list of the leaderboard to retrieve. This and accountIds are mutually exclusive; if both are sent, accountIds will be preferred.
 offset | `0` | `> 0` | The number of rows to offset (generally used for pagination). Pagination links will also be provided in the response.
-orderBy | desc | `asc` or `desc` | the order of the sort.
-sortBy | totalInteractionCount | `total_interactions`, `interaction_rate` | The method by which the accountStatistics are sorted. 
+orderBy | `desc` | `asc` or `desc` | the order of the sort.
+sortBy | `total_interactions` | `total_interactions`, `interaction_rate` | The method by which the accountStatistics are sorted. 
 startDate | One day earlier than `endDate` | - | The startDate of the leaderboard rage. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00). This must be before endDate.
 
 #### Response
