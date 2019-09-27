@@ -25,7 +25,7 @@ type | enum (episode, extra_clip, link, live_video, live_video_complete, live_vi
 updated | date ("yyyy&#8209;mm&#8209;dd&nbsp;hh:mm:ss") | The date and time the post was most recently updated in CrowdTangle, which is most often via getting new scores from the platform. Time zone is UTC.
 
 ### <a name="statistics"></a>Statistics
-Two sets of metrics for a post: `actual` and `expected`. `actual` represents the actual metrics of the post, e.g., likeCount or commentCount. `expected` represents what that post's metrics were expected to be given that post's properties, as calculated by CrowdTangle. These metrics differ by `platform`. For instance, Facebook will include, "likeCount," "commentCount," and "shareCount" while Instagram includes "likeCount" and "commentCount." The full list is below. 
+Two sets of metrics for a post: `actual` and `expected`. `actual` represents the actual metrics of the post, e.g., likeCount or commentCount. `expected` represents what that post's metrics were expected to be given that post's properties, as calculated by CrowdTangle. These metrics differ by `platform`. For instance, Facebook will include, "likeCount," "commentCount," and "shareCount" while Instagram includes "favoriteCount" and "commentCount." The full list is below. 
 
 #### Properties
 
@@ -58,6 +58,6 @@ Property | Type | Description
 ---------|------|-------------
 full | string | The source of the full-sized version of the media. 
 height | int | The height of the media.
-type     | enum (photo or video) | The type of the media.
+type | enum (photo or video) | The type of the media.
 url | string | The source of the media.
 width | int | The width of the media.
