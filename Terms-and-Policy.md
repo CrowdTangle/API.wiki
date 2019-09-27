@@ -24,4 +24,4 @@ By using the CrowdTangle API, you agree to follow the guidelines set forth by th
     - A person using the API or on behalf of a legal entity with the authority to bind such entity to the policy ("you", "your").
 - Responsibility
     - You agree to defend, indemnify and hold harmless CrowdTangle from and against all damages, losses, and expenses of any kind (including reasonable legal fees and costs) related to any claim against us related to your service, actions, content or information.
-    - API use remains bound by the terms already agreed to with CrowdTangle.
+    - API use remains bound by the terms already agreed to with CrowdTangle, which may be our [general terms](https://www.crowdtangle.com/terms).
