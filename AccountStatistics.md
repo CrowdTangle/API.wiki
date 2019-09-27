@@ -2,8 +2,6 @@
 
 An AccountStatistics object represents the aggregate statistics of an [account](https://github.com/CrowdTangle/API/wiki/Account) over the specified time. A list of these objects makes up a leaderboard, see examples in [/leaderboard](https://github.com/CrowdTangle/API/wiki/Leaderboard).
 
-*NOTE: Twitter's [Developer Policy](https://developer.twitter.com/en/developer-terms/agreement-and-policy#f-be-a-good-partner-to-twitter) mandates that we transmit nothing via the API but Tweet IDs or User IDs, so any Twitter fields that do not meet that policy will be blank or removed. To reconstruct tweets or users, you must make API calls to Twitter with the data you get back.*
-
 #### Properties
 
 Property | Type | Description 
@@ -25,11 +23,9 @@ favoriteCount | int | Total number of favorites.
 hahaCount | int | Total number of hahas.
 interactionRate | double | The interactionRate for the given aggregation. This is provided at a percentage. E.g., An `interactionRate` of 1.324 is 1.32%, not 132%.
 likeCount| int | Total number of likes for given aggregation.
-loopCount | int | Total number of loops.
 loveCount | int | Total number of loves.
 postCount | int | Total number of posts posted for the given aggregation.
 repostCount | int | Total number of reposts.
-retweetCount | int | Total number of retweets.
 sadCount | int | Total number of sads.
 shareCount | int | Total number of shares.
 totalInteractionCount | int | The sum of the individual metric counts. E.g., likeCount + shareCount + commentCount.
