@@ -1,8 +1,6 @@
 ### Post
 A post object represents a single post from any of the supported platforms (e.g., Facebook, Instagram). All posts also contain an [account object](https://github.com/CrowdTangle/API/wiki/Account). Below are the properties of a post. See examples in [/posts](https://github.com/CrowdTangle/API/wiki/Posts).
 
-*NOTE: Twitter's [Developer Policy](https://developer.twitter.com/en/developer-terms/agreement-and-policy#f-be-a-good-partner-to-twitter) mandates that we transmit nothing via the API but Tweet IDs or User IDs, so any Twitter fields that do not meet that policy will be blank or removed. To reconstruct tweets or users, you must make API calls to Twitter with the data you get back.*
-
 #### Properties
 
 Property | Type | Description 
@@ -17,18 +15,17 @@ id | int | The unique identifier of the post in the CrowdTangle system. This ID 
 link | string | An external URL that the post links to, if available. (Facebook only)
 media | array of [media](#media) | An array of available media for the post.
 message | text | The user-submitted text on a post.
-platform | enum (facebook, instagram, reddit, twitter, vine) | The platform on which the post was posted. E.g., Facebook, Twitter, Reddit, etc.
+platform | enum (facebook, instagram, reddit) | The platform on which the post was posted. E.g., Facebook, Instagram, etc.
 platformId | string | The platform's ID for the post.
 postUrl | string | The URL to access the post on its platform.
 score | double | The score of a post as measured by the request. E.g. it will represent the overperforming score if the request `sortBy` specifies `overperforming`, the interaction rate if the request specifies `interaction_rate`, etc.
 statistics | [Statistics](#statistics) | Performance metrics associated with the post. 
 subscriberCount | int | The number of subscriber the account had *when the post was published*. This is in contrast to the subscriberCount found on the [account](https://github.com/CrowdTangle/API/wiki/Account), which represents the current number of subscribers an account has.
-type | enum (photo, video, link, native_video, vine, youtube, tweet, status) | The type of the post.
+type | enum (episode, extra_clip, link, live_video, live_video_complete, live_video_scheduled, native_video, photo, status, trailer, video, vine, youtube) | The type of the post.
 updated | date ("yyyy&#8209;mm&#8209;dd&nbsp;hh:mm:ss") | The date and time the post was most recently updated in CrowdTangle, which is most often via getting new scores from the platform. Time zone is UTC.
 
-
 ### <a name="statistics"></a>Statistics
-Two sets of metrics for a post: `actual` and `expected`. `actual` represents the actual metrics of the post, e.g., likeCount or commentCount. `expected` represents what that post's metrics were expected to be given that post's properties, as calculated by CrowdTangle. These metrics differ by `platform`. For instance, Facebook will include, "likeCount," "commentCount," and "shareCount" while Twitter includes "likeCount" and "retweetCount." The full list is below. 
+Two sets of metrics for a post: `actual` and `expected`. `actual` represents the actual metrics of the post, e.g., likeCount or commentCount. `expected` represents what that post's metrics were expected to be given that post's properties, as calculated by CrowdTangle. These metrics differ by `platform`. For instance, Facebook will include, "likeCount," "commentCount," and "shareCount" while Instagram includes "likeCount" and "commentCount." The full list is below. 
 
 #### Properties
 
@@ -42,14 +39,11 @@ expected | Map&lt;String,&nbsp;Long&gt; | A set of key-values pairs representing
 Property | platforms
 ---------|-------------
 angryCount | Facebook
-commentCount | Facebook, Instagram, Reddit, Vine 
+commentCount | Facebook, Instagram, Reddit 
 favoriteCount | Instagram
 hahaCount | Facebook
-likeCount | Facebook, Twitter, Vine
-loopCount | Vine
+likeCount | Facebook
 loveCount | Facebook
-repostCount | Vine
-retweetCount | Twitter
 sadCount | Facebook
 shareCount | Facebook
 upCount | Reddit
