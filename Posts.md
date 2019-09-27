@@ -27,8 +27,6 @@ weightAngry, weightComment, weightHaha, weightLike, weightLoop, weightLove, weig
 
 The Response contains both a status code and a result. The status will always be 200 if there is no error. The result contains an array of [post objects](https://github.com/CrowdTangle/API/wiki/Post) and a [pagination object](https://github.com/CrowdTangle/API/wiki/Pagination) with URLs for both the next and previous page, if they exist. Below is an example response. 
 
-*Note: Twitter responses will return differently. See [Post documentation](https://github.com/CrowdTangle/API/wiki/Post) for details.*
-
 <!-- https://api.crowdtangle.com/posts?token=TOKEN&listIds=235849&sortBy=custom -->
 ```
 {
@@ -184,7 +182,7 @@ Retrieves a specific post. There are two versions of this endpoint, depending up
 Parameter | Description
 ----------|-------------
 id | The ID of the post on its platform. This is provided as a path variable in the URL. For Facebook and Instagram, requires the full [number]_[number] ID format.
-account | The slug or ID of the posting account on its platform. This is required for Twitter and Reddit, ignored for Facebook and Instagram (where a post ID contain the account's ID).
+account | The slug or ID of the posting account on its platform. This is required for Reddit, ignored for Facebook and Instagram (where a post ID contain the account's ID).
 
 #### Endpoint - CrowdTangle ID
 
@@ -199,8 +197,6 @@ id | The CrowdTangle ID of the post. This is provided as a path variable in the 
 #### Response
 
 The response contains a status code and a result. The result is an array of posts containing a single [post](https://github.com/CrowdTangle/API/wiki/Post).
-
-*Note: Twitter responses will return differently. See [Post documentation](https://github.com/CrowdTangle/API/wiki/Post) for details.*
 
 <!-- https://api.crowdtangle.com/posts/1686762829?token=TOKEN -->
 ```
