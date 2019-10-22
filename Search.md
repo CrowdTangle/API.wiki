@@ -17,7 +17,7 @@ Parameter | Default | Options | Description
 and | `null` | - | An AND term that is added to the search query. For instance, if your `searchTerm` is 'lebron james, steph curry' and your `and` term is 'GOAT,' the posts must match ('lebron james' AND 'GOAT') OR ('steph curry' AND 'GOAT')
 count | `10` | `1-100` | The number of posts to return.
 endDate | now | - | The latest date at which a post could be posted. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00).
-language | null | (all languages)| 2-character Locale code	Exceptions: Some languages require more than two characters: Chinese (Simplified) is zh-CN and Chinese (Traditional) is zh-TW.
+language | null (all languages)| 2-character Locale code | Exceptions: Some languages require more than two characters: Chinese (Simplified) is zh-CN and Chinese (Traditional) is zh-TW.
 inAccountIds | null | - |A comma-separated list of the IDs of accounts to search within. 
 inListIds | null | - | A comma-separated list of the IDs of lists to search within. 
 minInteractions | `0` | `> 0` | If set, will exclude posts with total interactions below this threshold.
