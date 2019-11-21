@@ -14,7 +14,7 @@ Note: **Please use startDate!** Our system works much more quickly (and with muc
 
 Parameter | Default | Options | Description 
 ----------|---------|---------|-------------
-and | `null` | - | Post search is split into OR, AND and NOT chunks. This is the AND section. Each is a phrase match, meaning that `searchTerm` (which is OR) is "CrowdTangle, API" and `and` is "so fast, great documentation," it will search for (("CrowdTangle" AND "so fast" AND "great documentation") OR ("API" AND "so fast" AND "great documentation")).
+and | `null` | - | Post search is split into OR, AND and NOT chunks. This is the AND section. Each is a phrase match, meaning that `searchTerm` is "CrowdTangle, API" and `and` is "so fast, great documentation," it will search for (("CrowdTangle" AND "so fast" AND "great documentation") OR ("API" AND "so fast" AND "great documentation")).
 count | `10` | `1-100` | The number of posts to return.
 endDate | now | - | The latest date at which a post could be posted. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00).
 language | null (all languages)| 2-character Locale code | Exceptions: Some languages require more than two characters: Chinese (Simplified) is zh-CN and Chinese (Traditional) is zh-TW.
@@ -22,7 +22,7 @@ inAccountIds | null | - |A comma-separated list of the IDs of accounts to search
 inListIds | null | - | A comma-separated list of the IDs of lists to search within. 
 minInteractions | `0` | `> 0` | If set, will exclude posts with total interactions below this threshold.
 minSubscriberCount | `0` | `> 0` | The minimum number of subscribers an account must have to be included in the search results. 
-not | `null` | - | A corollary to `and`, `not` will exclude all posts/phrases matching this word. 
+not | `null` | - | A corollary to `and`, `not` will exclude all posts matching this word/phrase. 
 notInAccountIds | null | - |A comma-separated list of the IDs of accounts to exclude. This behaves the same as notInListIds, except with specific accounts. 
 notInListIds | null | - |  A comma-separated list of the the IDs of lists to exclude from results. For instance, if don't want to see news outlet mentions of your search term, 'Lebron James,' you could exclude your sports publishers list.
 notInTitle | `null` | - | Exclude all posts whose _account_ title matches this term. E.g. search for "CrowdTangle" but ignore any accounts that include the word "CrowdTangle" to see what other accounts are posting.
