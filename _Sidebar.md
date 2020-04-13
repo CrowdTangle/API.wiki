@@ -1,6 +1,7 @@
 - [Getting Started](https://github.com/CrowdTangle/API/wiki/home)
 
 ### Endpoints
+- [/post/:id](https://github.com/CrowdTangle/API/wiki/Posts#get-postid)
 - [/posts](https://github.com/CrowdTangle/API/wiki/Posts)
 - [/posts/search](https://github.com/CrowdTangle/API/wiki/Search)
 - [/leaderboard](https://github.com/CrowdTangle/API/wiki/Leaderboard)
