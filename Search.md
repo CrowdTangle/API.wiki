@@ -17,6 +17,7 @@ Parameter | Default | Options | Description
 and | `null` | - | Post search is split into OR, AND and NOT chunks. This is the AND section. Each is a phrase match, meaning that `searchTerm` is "CrowdTangle, API" and `and` is "so fast, great documentation," it will search for (("CrowdTangle" AND "so fast" AND "great documentation") OR ("API" AND "so fast" AND "great documentation")).
 count | `10` | `1-100` | The number of posts to return.
 endDate | now | - | The latest date at which a post could be posted. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00).
+includeHistory | `null` (does not include) | `true` | Includes timestep data for growth of each post returned.
 language | null (all languages)| 2-character Locale code | Exceptions: Some languages require more than two characters: Chinese (Simplified) is zh-CN and Chinese (Traditional) is zh-TW.
 inAccountIds | null | - |A comma-separated list of the IDs of accounts to search within. 
 inListIds | null | - | A comma-separated list of the IDs of lists to search within. 
