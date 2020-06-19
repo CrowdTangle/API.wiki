@@ -12,6 +12,7 @@ Parameter | Default | Options | Description
 ----------|---------|---------|-------------
 count | `10` | `1-100` | The number of posts to return.
 endDate | now | - | The latest date at which a post could be posted. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00).
+includeHistory | `null` (does not include) | `true` | Includes timestep data for growth of each post returned.
 language | `null` (all languages) | [2-character Locale code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) | Exceptions: Some languages require more than two characters: Chinese (Simplified) is zh-CN and Chinese (Traditional) is zh-TW.
 listIds | `null` (i.e. the entire dashboard) | - | The IDs of lists or saved searches to retrieve. These can be separated by commas to include multiple lists.
 minInteractions | `0` | `> 0` | If set, will exclude posts with total interactions below this threshold.
@@ -182,6 +183,7 @@ Retrieves a specific post. There are two versions of this endpoint, depending up
 Parameter | Description
 ----------|-------------
 id | The ID of the post on its platform. This is provided as a path variable in the URL. For Facebook and Instagram, requires the full [number]_[number] ID format.
+includeHistory | `null` (does not include) | `true` | Includes timestep data for growth of each post returned.
 account | The slug or ID of the posting account on its platform. This is required for Reddit, ignored for Facebook and Instagram (where a post ID contain the account's ID).
 
 #### Endpoint - CrowdTangle ID
