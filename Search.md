@@ -1,6 +1,6 @@
 ## GET /posts/search
 
-*Note: Access to the Search is restricted to a limited set customers and usage requires prior approval by CrowdTangle.*
+*Note: Access to the Search is restricted to a limited set customers and usage requires prior approval by CrowdTangle. [Apply here to activate Search.](https://www.facebook.com/help/contact/908993259530156).* 
 
 Retrieve a set of posts for the given parameters and search terms. This endpoint, unlike the main `/posts` endpoint, searches the entire, cross-platform CrowdTangle system of posts. It can be limited by lists and accounts, but by default will search beyond the dashboard the token is associated with.
 
@@ -30,7 +30,7 @@ notInTitle | `null` | - | Exclude all posts whose _account_ title matches this t
 offset | `0` | `> 0` | The number of posts to offset (generally used for pagination). Pagination links will also be provided in the response.
 platforms | `null` (i.e., all platforms) | facebook, instagram, reddit | The platforms from which to retrieve posts. This value can be comma-separated.
 searchField | `text_fields_and_image_text` | text_fields_and_image_text, include_query_strings , text_fields_only , account_name_only, image_text_only  | This allows you to search image text, URLs with query strings, and account names, in addition to text fields only or both text fields and image text.
-searchTerm | `null` | Any string | Post search is split into OR, AND and NOT chunks. This is the OR section. Each is a phrase match, meaning that "CrowdTangle API, organized so cleanly" will search for "CrowdTangle API" or "organized so cleanly." If you want to find those phrases together, put one in here and put one in the AND section.
+searchTerm | `null` | Any string | Note: Use the [API request form](https://www.facebook.com/help/contact/908993259530156) to request activation of Boolean search for this parameter. By default, post search is split into OR, AND and NOT chunks. This is the OR section. Each is a phrase match, meaning that "CrowdTangle API, organized so cleanly" will search for "CrowdTangle API" or "organized so cleanly." If you want to find those phrases together, put one in here and put one in the AND section.
 sortBy | `overperforming` | `date`, `interaction_rate`, `overperforming`, `total_interactions`, `underperforming` | The method by which to filter and order posts.
 startDate | `null`| - | The earliest date at which a post could be posted. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00). This must be before endDate. Timeframe and startDate are mutually exclusive; if both are passed, startDate will be preferred.
 timeframe | `6 HOUR` | Any valid SQL interval (No, we don't pass it through to our database. Don't be silly) | The interval of time to consider from the endDate. Timeframe and startDate are mutually exclusive; if both are passed, startDate will be preferred.
