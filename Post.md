@@ -12,6 +12,7 @@ date | date ("yyyy&#8209;mm&#8209;dd&nbsp;hh:mm:ss") | The date and time the pos
 description | text | Further details, if available. Associated with links or images across different platforms.
 expandedLinks | map of text | A map where the keys are the original links that came in the post (which are often shortened), and the values are the expanded links. 
 id | int | The unique identifier of the post in the CrowdTangle system. This ID is specific to CrowdTangle, not the platform from which the post originated.
+imageText | string | The text, if it exists, within an image.
 link | string | An external URL that the post links to, if available. (Facebook only)
 media | array of [media](#media) | An array of available media for the post.
 message | text | The user-submitted text on a post.
