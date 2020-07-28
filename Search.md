@@ -18,13 +18,15 @@ Note: **Please use startDate!** Our system works much more quickly (and with muc
 
 Parameter | Default | Options | Description 
 ----------|---------|---------|-------------
+accountTypes | `null` (all) | `facebook_page`, `facebook_group`, `facebook_profile` | Limits search to a specific Facebook account type. You can use more than one type. 
 and | `null` | - | Post search is split into OR, AND and NOT chunks. This is the AND section. Each is a phrase match, meaning that `searchTerm` is "CrowdTangle, API" and `and` is "so fast, great documentation," it will search for (("CrowdTangle" AND "so fast" AND "great documentation") OR ("API" AND "so fast" AND "great documentation")).
+brandedContent | `no_filter` e.g. all| `as_publisher`, `as_marketer`, `exclude`, `no_filter` | Limits to or excludes posts that have been marked as Branded Content, either as Publisher or Marketer.
 count | `10` | `1-100` | The number of posts to return.
 endDate | now | - | The latest date at which a post could be posted. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00).
 includeHistory | `null` (does not include) | `true` | Includes timestep data for growth of each post returned.
-language | null (all languages)| 2-character Locale code | Exceptions: Some languages require more than two characters: Chinese (Simplified) is zh-CN and Chinese (Traditional) is zh-TW.
 inAccountIds | null | - |A comma-separated list of the IDs of accounts to search within. 
 inListIds | null | - | A comma-separated list of the IDs of lists to search within. 
+language | null (all languages)| 2-character Locale code | Exceptions: Some languages require more than two characters: Chinese (Simplified) is zh-CN and Chinese (Traditional) is zh-TW.
 minInteractions | `0` | `> 0` | If set, will exclude posts with total interactions below this threshold.
 minSubscriberCount | `0` | `> 0` | The minimum number of subscribers an account must have to be included in the search results. 
 not | `null` | - | A corollary to `and`, `not` will exclude all posts matching this word/phrase. 
@@ -32,6 +34,7 @@ notInAccountIds | null | - |A comma-separated list of the IDs of accounts to exc
 notInListIds | null | - |  A comma-separated list of the the IDs of lists to exclude from results. For instance, if don't want to see news outlet mentions of your search term, 'Lebron James,' you could exclude your sports publishers list.
 notInTitle | `null` | - | Exclude all posts whose _account_ title matches this term. E.g. search for "CrowdTangle" but ignore any accounts that include the word "CrowdTangle" to see what other accounts are posting.
 offset | `0` | `> 0` | The number of posts to offset (generally used for pagination). Pagination links will also be provided in the response.
+pageAdminTopCountry | `null` | [2-character country code](https://en.m.wikipedia.org/wiki/List_of_ISO_3166_country_codes#Current_ISO_3166_country_codes) | Limits to posts for which the account has the pageAdminTopCountry matching the parameter setting. 
 platforms | `null` (i.e., all platforms) | facebook, instagram, reddit | The platforms from which to retrieve posts. This value can be comma-separated.
 searchField | `text_fields_and_image_text` | text_fields_and_image_text, include_query_strings , text_fields_only , account_name_only, image_text_only  | This allows you to search image text, URLs with query strings, and account names, in addition to text fields only or both text fields and image text.
 searchTerm | `null` | Any string | Note: Use the [API request form](https://www.facebook.com/help/contact/908993259530156) to request activation of Boolean search for this parameter. By default, post search is split into OR, AND and NOT chunks. This is the OR section. Each is a phrase match, meaning that "CrowdTangle API, organized so cleanly" will search for "CrowdTangle API" or "organized so cleanly." If you want to find those phrases together, put one in here and put one in the AND section.
@@ -39,6 +42,7 @@ sortBy | `overperforming` | `date`, `interaction_rate`, `overperforming`, `total
 startDate | `null`| - | The earliest date at which a post could be posted. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00). This must be before endDate. Timeframe and startDate are mutually exclusive; if both are passed, startDate will be preferred.
 timeframe | `6 HOUR` | Any valid SQL interval (No, we don't pass it through to our database. Don't be silly) | The interval of time to consider from the endDate. Timeframe and startDate are mutually exclusive; if both are passed, startDate will be preferred.
 types | `null` (all) | `episode`, `extra_clip`, `link`, `live_video`, `live_video_complete`, `live_video_scheduled`, `native_video`, `photo`, `status`, `trailer`, `video`, `youtube` | The types of post to include. These can be separated by commas to include multiple types. If you want all live videos (whether currently or formerly live), be sure to include both live_video and live_video_complete.
+Verified | `no_filter` (all) | `only`, `exclude`, `no_filter` | Limits to posts where the account has the verified setting matching the input. This is in addition to the current verifiedOnly parameter. If both are included, Verified will supersede verifiedOnly. 
 verifiedOnly | `false` | - | Limit results to verified accounts only. Note, this only applies to platforms that supply information about verified accounts.
 
 #### Response
