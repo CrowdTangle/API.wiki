@@ -6,9 +6,11 @@ An Account Object represents a page, account or user on a given platform. See ex
 
 Property | Type | Descriptions
 ---------|------|-------------
+accountType | string | For Facebook only. Options are facebook_page, facebook_profile, facebook_group.
 handle | string | The handle or vanity URL of the account.
 id | int | The unique identifier of the account in the CrowdTangle system. This ID is specific to CrowdTangle, not the platform on which the account exists. 
 name | string | The name of the account.
+pageAdminTopCountry | string | The [ISO country code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) of the the country from where the plurality of page administrators operate. 
 platform | enum (facebook, instagram, reddit) | The platform on which the account exists.
 platformId | string | The platform's ID for the account. This is not shown for Facebook public users.
 profileImage | string | A URL pointing at the profile image.
