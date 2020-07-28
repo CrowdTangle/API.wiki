@@ -26,7 +26,7 @@ endDate | now | - | The latest date at which a post could be posted. Time zone i
 includeHistory | `null` (does not include) | `true` | Includes timestep data for growth of each post returned.
 inAccountIds | null | - |A comma-separated list of the IDs of accounts to search within. 
 inListIds | null | - | A comma-separated list of the IDs of lists to search within. 
-language | null (all languages)| 2-character Locale code | Exceptions: Some languages require more than two characters: Chinese (Simplified) is zh-CN and Chinese (Traditional) is zh-TW.
+language | null (all languages)| [2-character Locale code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) | Exceptions: Some languages require more than two characters: Chinese (Simplified) is zh-CN and Chinese (Traditional) is zh-TW.
 minInteractions | `0` | `> 0` | If set, will exclude posts with total interactions below this threshold.
 minSubscriberCount | `0` | `> 0` | The minimum number of subscribers an account must have to be included in the search results. 
 not | `null` | - | A corollary to `and`, `not` will exclude all posts matching this word/phrase. 
