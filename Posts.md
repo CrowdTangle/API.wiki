@@ -14,6 +14,7 @@ To calculate the number of responses you'll get for each query, request activati
 
 Parameter | Default | Options | Description 
 ----------|---------|---------|-------------
+brandedContent | `no_filter` e.g. all| `as_publisher`, `as_marketer`, `exclude`, `no_filter` | Limits to or excludes posts that have been marked as Branded Content, either as Publisher or Marketer.
 count | `10` | `1-100` | The number of posts to return.
 endDate | now | - | The latest date at which a post could be posted. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00).
 includeHistory | `null` (does not include) | `true` | Includes timestep data for growth of each post returned.
@@ -21,11 +22,13 @@ language | `null` (all languages) | [2-character Locale code](https://en.wikiped
 listIds | `null` (i.e. the entire dashboard) | - | The IDs of lists or saved searches to retrieve. These can be separated by commas to include multiple lists.
 minInteractions | `0` | `> 0` | If set, will exclude posts with total interactions below this threshold.
 offset | `0` | `> 0` | The number of posts to offset (generally used for pagination). Pagination links will also be provided in the response.
+pageAdminTopCountry | `null` | [2-character Locale code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) | Limits to posts for which the account has the pageAdminTopCountry matching the parameter setting. 
 searchTerm | `null` | Any string | Returns only posts that match this search term. Terms AND automatically. Separate with commas for OR, use quotes for phrases. E.g. CrowdTangle API -> AND. CrowdTangle, API -> OR. "CrowdTangle API" -> AND in that exact order. You can also use traditional Boolean search with this parameter.
 sortBy | `overperforming` | `date`, `interaction_rate`, `overperforming`, `total_interactions`, `underperforming` | The method by which to filter and order posts.
 startDate | `null`| - | The earliest date at which a post could be posted. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00). This must be before endDate. Timeframe and startDate are mutually exclusive; if both are passed, startDate will be preferred.
 timeframe | `6 HOUR` | Any valid SQL interval (No, we don't pass it through to our database. Don't be silly) | The interval of time to consider from the endDate. Timeframe and startDate are mutually exclusive; if both are passed, startDate will be preferred. Depending on the number of posts, longer timeframes may not return within the timeout window. If you get a 504, try shortening your timeframe.
-types | `null` (all) | `episode`, `extra_clip`, `link`, `live_video`, `live_video_complete`, `live_video_scheduled`, `native_video`, `photo`, `status`, `trailer`, `video`, `vine`, `youtube` | The types of post to include. These can be separated by commas to include multiple types. If you want all live videos (whether currently or formerly live), be sure to include both live_video and live_video_complete. The "video" type does not mean all videos, it refers to videos that aren't native_video, youtube or vine (e.g. a video on Vimeo).
+types | `null` (all) | `episode`, `extra_clip`, `link`, `live_video`, `live_video_complete`, `live_video_scheduled`, `native_video`, `photo`, `status`, `trailer`, `video`, `vine`, `youtube` | The types of post to include. These can be separated by commas to include multiple types. If you want all live videos (whether currently or formerly live), be sure to include both live_video and live_video_complete. The "video" type does not mean all videos, it refers to videos that aren't native_video or youtube (e.g. a video on Vimeo).
+Verified | `no_filter` (all) | `only`, `exclude`, `no_filter` | Limits to posts where the account has the verified setting matching the input. This is in addition to the current verifiedOnly parameter. If both are included, Verified will supersede verifiedOnly. 
 weightAngry, weightComment, weightHaha, weightLike, weightLove, weightRepost, weightSad, weightShare, weightUpvote, weightView, weightWow | 0 | 0-10 | How much weight to give to each type of interaction. If you send in no weights, all weights will use the current dashboard defaults. If you send in at least one weight, all other weights will default to 0. Weights are multiplied by interaction counts: e.g. weightsComment at 1 and all others at 0 will find the most commented-on posts. weightLike at 1 and weightShare at 2 will give shares twice the impact as likes when computing scores.
 
 #### Response
