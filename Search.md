@@ -8,6 +8,10 @@ Retrieve a set of posts for the given parameters and search terms. This endpoint
 
 `GET https://api.crowdtangle.com/posts/search`
 
+#### Calculating the number of responses
+
+To calculate the number of responses you'll get for each query, request activation of the hitCount setting [here](https://www.facebook.com/help/contact/908993259530156). Once it's activated, make the query with your full date ranges and `count = 0`. This will return the total number of matches for the search within your date range as a hitCount property. 
+
 #### Parameters
 
 Note: **Please use startDate!** Our system works much more quickly (and with much less strain) when it only has to search a subset of dates for your data. If you're looking only for posts in 2019, put in a startDate of 2019-01-01 and our system will know it can ignore years' worth of data. If the event you're interested in happened yesterday, put that in and it will return very quickly! We're not making startDate mandatory, but please strongly consider using it!
