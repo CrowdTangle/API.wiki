@@ -181,7 +181,7 @@ The Response contains both a status code and a result. The status will always be
 
 Retrieves a specific post. There are two versions of this endpoint, depending upon what you need. Both return the same data. Please note that you must use a dashboard token that corresponds to the post platform - i.e. an Instagram token for Instagram posts, and a Facebook token for Facebook posts.
 
-Please also note that the ID format for Facebook and Instagram are different. For Instagram, it's [post_id]_[page_id], while for Facebook, it's [page_id]_[post_id].
+Please also note that the ID format for Facebook and Instagram are different. For Instagram, it's `[post_id]_[page_id]`, while for Facebook, it's `[page_id]_[post_id]`.
 
 #### Endpoint - Platform ID
 
