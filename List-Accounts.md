@@ -6,6 +6,11 @@ Retrieve the accounts for a given list. Accounts may only be retrieved for [list
 
 `GET https://api.crowdtangle.com/lists/:listId/accounts` (note that :listID is a placeholder for the actual List ID)
 
+#### Path Variables
+
+Path Variable | Default | Options | Description 
+----------|---------|---------|-------------
+:listId | `null` | N/A | The id of the list for which to retrieve accounts. This is provided as a path variable in the URL.
 
 #### Parameters
 
@@ -13,7 +18,6 @@ Parameter | Default | Options | Description
 ----------|---------|---------|-------------
 count | `10` | `1-100` | The number of accounts to return.
 offset | `0` | `>= 0` | The number of accounts to offset (generally used for pagination). Pagination links will also be provided in the response.
-listId | `null` | N/A | The id of the list for which to retrieve accounts. This is provided as a path variable in the URL.
 
 #### Response
 
