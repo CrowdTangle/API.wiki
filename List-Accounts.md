@@ -1,10 +1,10 @@
 ## GET /lists/:listId/accounts
 
-Retrieve the accounts for a given list. Accounts may only be retrieved for [lists](https://github.com/CrowdTangle/API/wiki/List) of type `LIST`, as saved searches and saved posts do not have associated accounts.
+Retrieve the accounts for a given list. Accounts may only be retrieved for [lists](https://github.com/CrowdTangle/API/wiki/List) of type `LIST`, as saved searches and saved posts do not have associated accounts. 
 
 #### Endpoint 
 
-`GET https://api.crowdtangle.com/lists/:listId/accounts`
+`GET https://api.crowdtangle.com/lists/:listId/accounts` (note that :listID is a placeholder for the actual List ID)
 
 
 #### Parameters
