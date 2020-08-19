@@ -12,7 +12,7 @@ Note: **Please use startDate!** Our system works much more quickly (and with muc
 
 Parameter | Default | Options | Description 
 ----------|---------|---------|-------------
-count | 100 | 1 - 500 | The number of posts to return.
+count | 100 | 1 - 1000 | The number of posts to return.
 endDate | now | - | The latest date at which a post could be posted. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd”.
 includeHistory | `null` (does not include) | `true` | Includes timestep data for growth of each post returned.
 link | `null` | - | The link to query by. Required.
