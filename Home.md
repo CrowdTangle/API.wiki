@@ -1,6 +1,8 @@
 ### Getting Started
 
-Welcome to the CrowdTangle API! You can use the CrowdTangle API to access posts, the leaderboard and the link-checker. Please contact your CrowdTangle representative for access. If you have access to the API, you can locate your API token via your dashboard under Settings > API Access. The CrowdTangle API is currently in a private beta, which means that while you can expect endpoints and parameters to remain stable, there will be other changes happening frequently.
+Welcome to the CrowdTangle API! You can use the CrowdTangle API to access posts, the leaderboard and the link-checker. Please contact your CrowdTangle representative for access. If you have access to the API, you can locate your API token via your dashboard under Settings > API Access. 
+
+***Please note that on October 20, 2020, we will be changing the structure of our CrowdTangle Post IDs. Read [this article](https://help.crowdtangle.com/en/articles/4450296-api-changes-post-ids) to ensure that your API tools are ready to accommodate this change.***
 
 #### Authentication 
 
