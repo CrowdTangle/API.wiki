@@ -19,7 +19,7 @@ curl "https://api.crowdtangle.com/posts?token=your-api-token"
 
 #### Making a Request
 
-All requests to the CrowdTangle API are made via GET to `https://api.crowdtangle.com/`. You must use https.
+All requests to the CrowdTangle API are made via GET to `https://api.crowdtangle.com/`. You must use https. Please visit the [API Cheat Sheet](https://help.crowdtangle.com/en/articles/3443476-api-cheat-sheet) to understand how pagination works with our API.
 
 Below are the available endpoints:
 
@@ -30,5 +30,6 @@ Below are the available endpoints:
 ##### [GET /links](https://github.com/CrowdTangle/API/wiki/Links)
 ##### [GET /lists](https://github.com/CrowdTangle/API/wiki/Lists)
 
+ 
 Happy coding!
  
