@@ -6,10 +6,6 @@ Retrieve a set of posts for the given parameters.
 
 `GET https://api.crowdtangle.com/posts`
 
-#### Calculating the number of responses
-
-To calculate the number of responses you'll get for each query, request activation of the hitCount setting [here](https://www.facebook.com/help/contact/908993259530156). Once it's activated, make the query with your full date ranges and `count = 0`. This will return the total number of matches for the search within your date range as a hitCount property.  
-
 #### Parameters
 
 Parameter | Default | Options | Description 
