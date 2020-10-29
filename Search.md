@@ -51,79 +51,116 @@ The Response contains both a status code and a result. The status will always be
 
 <!-- https://api.crowdtangle.com/posts/2013897106?token=TOKEN -->
 ```
+//Call: https://api.crowdtangle.com/posts/search?token=TOKEN&count=2&platforms=instagram&searchTerm=spongebob
 {
-  "status": 200,
-  "result": {
-    "posts": [
-      {
-        "id": 2013897106,
-        "platformId:" "8245623462_10153874455838463",
-        "platform": "Facebook",
-        "date": "2016-03-24 00:47:16",
-        "updated": "2017-04-14 22:35:20",
-        "type": "native_video",
-        "message": "LeBron James with a monster first half of highlights for the Cleveland Cavaliers!",
-        "expandedLinks": [
-          {
-            "original": "https://www.facebook.com/nba/videos/10153874455838463/",
-            "expanded": "https://www.facebook.com/nba/videos/10153874455838463/"
-          }
+    "status": 200,
+    "result": {
+        "posts": [
+            {
+                "platformId": "2430747914999752704_8048483788",
+                "platform": "Instagram",
+                "date": "2020-10-29 16:09:13",
+                "updated": "2020-10-29 19:16:26",
+                "type": "album",
+                "description": "your move biden😼 @nelkboys \n-------------------------------------------\nWelcome to @lolkowalski.anal ---------------\nHope you enjoy!\n---------------\nTag a friend to make their day! 🙌🎉\n---------------\nSupport the page for more ❤\n———————\n#memesdaily #memes😂 #memes #dankmemes #dankestmemes #funnymemes #funnyvideos #racooneggs #swaggersouls #kermitmemes #dogmemes #stupidmemes #russianbadger #wholesomememes #viral #robloxmemes #funnyvines #funny #deadmemes #dumbmemes #offensivememes #offensivememes💦👀💯😂😂💎🔥😤💦👌💯😂🙏😂😂💎💎🔥😤💦👀👀 #fortnite #vinesthatkeepmefromendingitall #vinez #fitzmemes #fitz #spongebobmemes #spongebob #memesvirales",
+                "postUrl": "https://www.instagram.com/p/CG7wFmcFOgA/",
+                "subscriberCount": 16210,
+                "score": 5.601123595505618,
+                "media": [
+                    {
+                        "type": "video",
+                        "url": "https://video-sea1-1.cdninstagram.com/v/t50.2886-16/122949371_696991084251666_2254624911693548026_n.mp4?_nc_cat=104&vs=17847823484380766_3400261711&_nc_vs=HBksFQAYJEdQc09WQWNTQ3YzaDZIa0NBUHFKUFdOcENVb2Zia1lMQUFBRhUAAsgBABUAGCRHUGhHVkFmU2xBbGlOVVFCQUlveTM4eThEWGxnYmtZTEFBQUYVAgLIAQAoABgAGwGIB3VzZV9vaWwBMRUAABgAFry6zoeHoLQ%2FFQIoAkMzLBdAPTvnbItDlhgSZGFzaF9iYXNlbGluZV8xX3YxEQB17gcA&ccb=2&_nc_sid=59939d&efg=eyJ2ZW5jb2RlX3RhZyI6InZ0c192b2RfdXJsZ2VuLjY0MC5jYXJvdXNlbF9pdGVtIn0%3D&_nc_ohc=FlW2Y_LowDIAX8MoxPb&_nc_ht=video-sea1-1.cdninstagram.com&oh=cf1ea844fb180481304cba578199cdf9&oe=5FC08662&_nc_rid=bfb325b314",
+                        "height": 0,
+                        "width": 0
+                    },
+                    {
+                        "type": "photo",
+                        "url": "https://scontent-sea1-1.cdninstagram.com/v/t51.29350-15/122846131_366536778121839_2835711148568567312_n.jpg?_nc_cat=111&ccb=2&_nc_sid=8ae9d6&_nc_ohc=I9zZKpLDkxcAX8Edz5D&_nc_ht=scontent-sea1-1.cdninstagram.com&oh=ff48970e6c456d6ad5c35da1b0577a04&oe=5FC0359A",
+                        "height": 800,
+                        "width": 640
+                    }
+                ],
+                "statistics": {
+                    "actual": {
+                        "favoriteCount": 441,
+                        "commentCount": 13
+                    },
+                    "expected": {
+                        "favoriteCount": 215,
+                        "commentCount": 4
+                    }
+                },
+                "account": {
+                    "id": 12625341,
+                    "name": "Kowalski.analysis",
+                    "handle": "lolkowalski.anal",
+                    "profileImage": "https://scontent-sea1-1.cdninstagram.com/v/t51.2885-15/s150x150/120798515_324484358851454_8006262765166311798_n.jpg?_nc_cat=102&ccb=2&_nc_sid=8ae9d6&_nc_ohc=4NjtWMHg9qYAX8muiwk&_nc_ht=scontent-sea1-1.cdninstagram.com&tp=7&oh=7af14f05c70cec57ae30fbc73aaa0a9c&oe=5FC0C74D",
+                    "subscriberCount": 16210,
+                    "url": "https://www.instagram.com/lolkowalski.anal/",
+                    "platform": "Instagram",
+                    "platformId": "8048483788",
+                    "verified": false
+                },
+                "newId": "12625341|2430747914999752704",
+                "id": 110177990485
+            },
+            {
+                "platformId": "2430746373845915986_452950430",
+                "platform": "Instagram",
+                "date": "2020-10-29 16:07:58",
+                "updated": "2020-10-29 19:12:35",
+                "type": "video",
+                "description": "Did you not hear me the first time... 😂\n.\n.\n.\n#meme #memes #spongebob #spongebobmemes #otf #orangetheory #orangetheoryfitness #hellweek #hellweek2020 #flex #arms #armworkout #armsworkout #biceps #triceps #shoulders #muscle #gains #strength #workout #workoutmeme #fitness #fitnessmeme",
+                "postUrl": "https://www.instagram.com/p/CG7vvLIJ5lS/",
+                "subscriberCount": 33290,
+                "score": 3.622107969151671,
+                "media": [
+                    {
+                        "type": "video",
+                        "url": "https://video-sea1-1.cdninstagram.com/v/t50.2886-16/122990926_109613797612159_8742625114362453296_n.mp4?_nc_cat=100&vs=17917143178490028_177546623&_nc_vs=HBkcFQAYJEdFNnhWQWQtR25oenNXTUFBRENkXzVrNEMxUjVia1lMQUFBRhUAAsgBACgAGAAbAYgHdXNlX29pbAExFQAAGAAW2Ornkf%2Fi0z8VAigCQzMsF0ARu2RaHKwIGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXqBwA%3D&ccb=2&_nc_sid=59939d&efg=eyJ2ZW5jb2RlX3RhZyI6InZ0c192b2RfdXJsZ2VuLjcyMC5mZWVkIn0%3D&_nc_ohc=QB2cENLm54UAX9nTcWc&_nc_ht=video-sea1-1.cdninstagram.com&oh=430ff67c681dc2d72eb397c549ed1ae0&oe=5FC030ED&_nc_rid=3aab47924d",
+                        "height": 0,
+                        "width": 0
+                    },
+                    {
+                        "type": "photo",
+                        "url": "https://scontent-sea1-1.cdninstagram.com/v/t51.29350-15/123137960_357996108745190_4752433128898279482_n.jpg?_nc_cat=107&ccb=2&_nc_sid=8ae9d6&_nc_ohc=kRAG7qpfnnYAX_4E_Ut&_nc_ht=scontent-sea1-1.cdninstagram.com&oh=2596387b30cdbe10916d6da4684df14e&oe=5FC21966",
+                        "height": 883,
+                        "width": 720
+                    }
+                ],
+                "statistics": {
+                    "actual": {
+                        "favoriteCount": 186,
+                        "commentCount": 5,
+                        "viewCount": 2627
+                    },
+                    "expected": {
+                        "favoriteCount": 55,
+                        "commentCount": 3,
+                        "viewCount": 720
+                    }
+                },
+                "account": {
+                    "id": 8953132,
+                    "name": "Austin Hendrickson",
+                    "handle": "trainingtall",
+                    "profileImage": "https://scontent-sea1-1.cdninstagram.com/v/t51.2885-15/s150x150/66480173_498100930731771_674954802056134656_n.jpg?_nc_cat=111&ccb=2&_nc_sid=8ae9d6&_nc_ohc=xYDt_yNs-w0AX-wj5Hm&_nc_ht=scontent-sea1-1.cdninstagram.com&tp=7&oh=4779f2a782dd1850280e01b50748e253&oe=5FC1FE33",
+                    "subscriberCount": 33290,
+                    "url": "https://www.instagram.com/trainingtall/",
+                    "platform": "Instagram",
+                    "platformId": "452950430",
+                    "verified": false
+                },
+                "imageText": "Friend: what was your workout today Me: arms Friend: okay but what else Me:... * @trainingtall",
+                "newId": "8953132|2430746373845915986",
+                "id": 110177735489
+            }
         ],
-        "link": "https://www.facebook.com/nba/videos/10153874455838463/",
-        "postUrl": "https://www.facebook.com/nba/posts/10153874455838463",
-        "subscriberCount": 29215226,
-        "score": 2.1423105540938283,
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.xx.fbcdn.net/hvideo-xpl1/v/t42.1790-2/12900635_575435455966516_2042072092_n.mp4?efg=eyJybHIiOjg1OCwicmxhIjo1ODMsInZlbmNvZGVfdGFnIjoic3ZlX3NkIn0%3D&rl=858&vabr=477&oh=9517d83ef9989d118408c1b40547a4c5&oe=56F5BE01",
-            "height": 0,
-            "width": 0
-          },
-          {
-            "type": "photo",
-            "url": "https://fb-s-b-a.akamaihd.net/h-ak-xft1/v/t15.0-10/s720x720/1067455_10153874459148463_1224669207_n.jpg?_nc_log=1&oh=5bc266c40ec589e72a57b24071e9a44b&oe=599922AE&__gda__=1501402904_1d6cde9fa2fd961836fb3d837c5e9f47",
-            "height": 405,
-            "width": 720,
-            "full": "https://scontent.xx.fbcdn.net/hvthumb-xfp1/v/t15.0-10/s720x720/1067455_10153874459148463_1224669207_n.jpg?oh=9ee5128ce31229fde1a2afb313775581&oe=5796F9AE"
-          }
-        ],
-        "statistics": {
-          "actual": {
-            "likeCount": 43511,
-            "shareCount": 2913,
-            "commentCount": 770,
-            "loveCount": 542,
-            "wowCount": 886,
-            "hahaCount": 67,
-            "sadCount": 5,
-            "angryCount": 4
-          },
-          "expected": {
-          "likeCount": 15442,
-          "shareCount": 696,
-          "commentCount": 261,
-          "loveCount": 359,
-          "wowCount": 296,
-          "hahaCount": 35,
-          "sadCount": 5,
-          "angryCount": 5
-          }
+        "pagination": {
+            "nextPage": "https://api.crowdtangle.com/posts/search?token=wN4VXF1yCsLJkVYtaTeRtVTvEYVJaEg9r3AQV9A9&sortBy=overperforming&endDate=2020-10-29T19:30&startDate=2020-10-29T13:30:39&searchTerm=spongebob&platforms=instagram&count=2&offset=2"
         },
-        "account": {
-          "id": 13509,
-          "name": "NBA",
-          "handle": "nba",
-          "profileImage": "https://scontent.xx.fbcdn.net/v/t1.0-1/p50x50/14702298_10154466099813463_299662269705201551_n.jpg?oh=64e2c4cb2649e9596bf78faee8e1ff67&oe=59971989",
-          "subscriberCount": 32956182,
-          "url": "https://www.facebook.com/8245623462",
-          "platform": "Facebook",
-          "platformId": "8245623462",
-          "verified": true
-        }
-      }
-    ]
-  }
+        "hitCount": 19
+    }
 }
 ```
 
