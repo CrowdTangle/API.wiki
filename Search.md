@@ -157,7 +157,7 @@ The Response contains both a status code and a result. The status will always be
             }
         ],
         "pagination": {
-            "nextPage": "https://api.crowdtangle.com/posts/search?token=wN4VXF1yCsLJkVYtaTeRtVTvEYVJaEg9r3AQV9A9&sortBy=overperforming&endDate=2020-10-29T19:30&startDate=2020-10-29T13:30:39&searchTerm=spongebob&platforms=instagram&count=2&offset=2"
+            "nextPage": "https://api.crowdtangle.com/posts/search?token=TOKEN&sortBy=overperforming&endDate=2020-10-29T19:30&startDate=2020-10-29T13:30:39&searchTerm=spongebob&platforms=instagram&count=2&offset=2"
         },
         "hitCount": 19
     }
