@@ -176,7 +176,7 @@ The Response contains both a status code and a result. The status will always be
             }
         ],
         "pagination": {
-            "nextPage": "https://api.crowdtangle.com/posts?token=wN4VXF1yCsLJkVYtaTeRtVTvEYVJaEg9r3AQV9A9&sortBy=total_interactions&endDate=2020-10-29T19:21&startDate=2020-10-29T13:21:06&listIds=1310154&searchField=TEXT_FIELDS_AND_IMAGE_TEXT&count=2&offset=2"
+            "nextPage": "https://api.crowdtangle.com/posts?token=TOKEN&sortBy=total_interactions&endDate=2020-10-29T19:21&startDate=2020-10-29T13:21:06&listIds=1310154&searchField=TEXT_FIELDS_AND_IMAGE_TEXT&count=2&offset=2"
         }
     }
 }
