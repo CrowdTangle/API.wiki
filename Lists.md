@@ -15,7 +15,7 @@ This endpoint accepts no parameters other than the token.
 The Response contains both a status code and a result. The status will always be 200 if there is no error. The result contains an array of list objects. 
 
 ```
-//Call: https://api.crowdtangle.com/lists?token=wN4VXF1yCsLJkVYtaTeRtVTvEYVJaEg9r3AQV9A9
+//Call: https://api.crowdtangle.com/lists?token=TOKEN
 {
     "status": 200,
     "result": {
