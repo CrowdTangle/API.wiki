@@ -24,6 +24,8 @@ statistics | [Statistics](#statistics) | Performance metrics associated with the
 subscriberCount | int | The number of subscriber the account had *when the post was published*. This is in contrast to the subscriberCount found on the [account](https://github.com/CrowdTangle/API/wiki/Account), which represents the current number of subscribers an account has.
 type | enum (episode, extra_clip, link, live_video, live_video_complete, live_video_scheduled, native_video, photo, status, trailer, video, vine, youtube) | The type of the post.
 updated | date ("yyyy&#8209;mm&#8209;dd&nbsp;hh:mm:ss") | The date and time the post was most recently updated in CrowdTangle, which is most often via getting new scores from the platform. Time zone is UTC.
+videoLengthMS | int | The length of the video in milliseconds.
+liveVideoStatus | string ("live", "completed", "upcoming") | The status of the live video.
 
 ### <a name="statistics"></a>Statistics
 Two sets of metrics for a post: `actual` and `expected`. `actual` represents the actual metrics of the post, e.g., likeCount or commentCount. `expected` represents what that post's metrics were expected to be given that post's properties, as calculated by CrowdTangle. These metrics differ by `platform`. For instance, Facebook will include, "likeCount," "commentCount," and "shareCount" while Instagram includes "favoriteCount" and "commentCount." The full list is below. 
@@ -49,6 +51,8 @@ sadCount | Facebook
 shareCount | Facebook
 upCount | Reddit
 wowCount | Facebook
+thankfulCount | Facebook
+careCount | Facebook
 
 ### <a name="media"></a>Media
 The media object represents a piece of media (e.g., video, photo) for a post. It contains the type, source and any additional metadata.
