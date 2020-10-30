@@ -52,8 +52,11 @@ sadCount | Facebook
 shareCount | Facebook
 upCount | Reddit
 wowCount | Facebook
-thankfulCount | Facebook
+thankfulCount* | Facebook
 careCount | Facebook
+
+*The purple flower "Thankful" reaction was a temporary reaction available in 2016 and 2017. (See more [HERE](https://about.fb.com/news/2017/05/join-facebook-in-celebrating-moms-around-the-world/)). This metric surfaces thankfulCount for legacy posts that accrued Thankful reactions prior to the reaction's removal from Facebook.
+
 
 ### <a name="media"></a>Media
 The media object represents a piece of media (e.g., video, photo) for a post. It contains the type, source and any additional metadata.
