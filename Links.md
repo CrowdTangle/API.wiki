@@ -1,6 +1,6 @@
 ## GET /links
 
-Retrieve a set of posts matching a certain link. This will return up to 100 posts. 
+Retrieve a set of posts matching a certain link. This will return up to 1000 posts. 
 
 #### Endpoint 
 
