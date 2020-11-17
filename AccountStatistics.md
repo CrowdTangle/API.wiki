@@ -33,9 +33,6 @@ upCount | int | Total number of upvotes.
 wowCount | int | Total number of wows.
 careCount | int | Total number of cares.
 threePlusMinuteVideoCount | int | The view count for the aggregation's videos of length 3 minutes or longer.
-videoTotalViewCount | int | The combined views for native Facebook videos of both the views from the parent posts and their shares
-videoAllCrosspostsViewCount | int | The total number of views, across all crossposts, for Facebook native videos that have been cross-posted on Facebook. 
-videoPostViewCount | int | On Facebook, the number of views accumulated directly from the aggregation's posts. This does not include video views accumulated from shares of that post.
 totalVideoTimeMS | int | Total video time in milliseconds.
 
 ### <a name="SubscriberData"></a>SubscriberData
