@@ -132,12 +132,10 @@ The Response contains both a status code and a result. The status will always be
                     "actual": {
                         "favoriteCount": 186,
                         "commentCount": 5,
-                        "viewCount": 2627
                     },
                     "expected": {
                         "favoriteCount": 55,
                         "commentCount": 3,
-                        "viewCount": 720
                     }
                 },
                 "account": {
