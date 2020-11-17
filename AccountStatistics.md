@@ -32,7 +32,7 @@ totalInteractionCount | int | The sum of the individual metric counts. E.g., lik
 upCount | int | Total number of upvotes.
 wowCount | int | Total number of wows.
 careCount | int | Total number of cares.
-threePlusMinuteVideoCount | int | The view count for the aggregation's videos of length 3 minutes or longer.
+threePlusMinuteVideoCount | int | The count of the aggregation's videos of length 3 minutes or longer.
 totalVideoTimeMS | int | Total video time in milliseconds.
 
 ### <a name="SubscriberData"></a>SubscriberData
