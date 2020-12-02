@@ -8,9 +8,9 @@ Retrieve the accounts for a given list. Accounts may only be retrieved for [list
 
 #### Path Variables
 
-Path Variable | Default | Options | Description 
-----------|---------|---------|-------------
-:listId | `null` | int| The id of the list for which to retrieve accounts. This is provided as a path variable in the URL.
+Path Variable | Options | Description 
+----------|---------|-------------
+:listId |int| The id of the list for which to retrieve accounts. This is provided as a path variable in the URL.
 
 #### Parameters
 
