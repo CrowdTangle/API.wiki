@@ -193,21 +193,26 @@ Please also note that the ID format for Facebook and Instagram are different. Fo
 
 `GET http://api.crowdtangle.com/post/:id`
 
+#### Path Variables
+
+Path Variable | Description 
+----------|-------------
+id | The ID of the post on its platform. This is provided as a path variable in the URL. For Facebook and Instagram, requires the full [number]_[number] ID format.
+
 #### Parameters
 
 Parameter | Description
 ----------|-------------
-id | The ID of the post on its platform. This is provided as a path variable in the URL. For Facebook and Instagram, requires the full [number]_[number] ID format.
-includeHistory | `null` (does not include) | `true` | Includes timestep data for growth of each post returned.
 account | The slug or ID of the posting account on its platform. This is required for Reddit, ignored for Facebook and Instagram (where a post ID contain the account's ID).
+includeHistory | `null` (does not include) | `true` | Includes timestep data for growth of each post returned.
 
 #### Endpoint - CrowdTangle ID
 
 `GET http://api.crowdtangle.com/ctpost/:id`
 
-#### Parameters
+#### Path Variables
 
-Parameter | Description
+Path Variable | Description
 ----------|-------------
 id | The CrowdTangle ID of the post. This is provided as a path variable in the URL.
 
