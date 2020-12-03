@@ -18,7 +18,7 @@ includeHistory | `null` (does not include) | `true` | Includes timestep data for
 link | `null` | - | The link to query by. Required.
 includeSummary | `false` | `true`, `false` | Adds a "summary" section with AccountStatistics for each platform that has posted this link. It will look beyond the count requested to summarize across the time searched. Requires a value for startDate.
 offset | 0 | >= 0 | The number of posts to offset (generally used for pagination). Pagination links will also be provided in the response.
-platforms | `null` (i.e., all platforms) | `facebook`, `instagram`, `reddit`  | The platforms from which to retrieve links. This value can be comma-separated.
+platforms | `null` (i.e., all platforms) | `facebook`, `instagram`, `reddit` (reddit is not currently available for the ACADEMICS vertical) | The platforms from which to retrieve links. This value can be comma-separated.
 searchField | `null` (i.e., does not support query strings) | `Include_query_strings` | Allows you to search URLs containing query strings.
 startDate | 0000-00-00 | - | The earliest date at which a post could be posted. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00).
 sortBy | `date` | `subscriber_count`, `total_interactions` | The method by which to order posts (defaults to the most recent). If `subscriber_count`, a startDate is required.
