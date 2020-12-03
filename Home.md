@@ -30,6 +30,9 @@ Below are the available endpoints:
 ##### [GET /links](https://github.com/CrowdTangle/API/wiki/Links)
 ##### [GET /lists](https://github.com/CrowdTangle/API/wiki/Lists)
 
+##### Postman Template
+[Postman](https://www.getpostman.com/) is a free API management software. [Click here to download a JSON file that you can import into Postman (unzip the file to access)](https://www.crowdtangle.com/assets/API-Demo.postman_collection.json.zip), and get a template for each endpoint. Please note that all parameters may not be present in the template; please view the Github API documentation to explore all parameter options. 
+
  
 Happy coding!
  
