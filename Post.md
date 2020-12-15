@@ -11,8 +11,9 @@ caption | text | The caption to a photo, if available.
 date | date ("yyyy&#8209;mm&#8209;dd&nbsp;hh:mm:ss") | The date and time the post was published. Time zone is UTC.
 description | text | Further details, if available. Associated with links or images across different platforms.
 expandedLinks | map of text | A map where the keys are the original links that came in the post (which are often shortened), and the values are the expanded links. 
-id | int | The unique identifier of the post in the CrowdTangle system. This ID is specific to CrowdTangle, not the platform from which the post originated.
+id | string ("account.id\|postExternalId") | The unique identifier of the post in the CrowdTangle system. This ID is specific to CrowdTangle, not the platform from which the post originated.
 imageText | string | The text, if it exists, within an image.
+legacyid | int | The legacy version of the unique identifier of the post in the CrowdTangle system. This ID is specific to CrowdTangle, not the platform from which the post originated.
 link | string | An external URL that the post links to, if available. (Facebook only)
 media | array of [media](#media) | An array of available media for the post.
 message | text | The user-submitted text on a post.
@@ -26,7 +27,7 @@ type | enum (album, igtv, link, live_video, live_video_complete, live_video_sche
 updated | date ("yyyy&#8209;mm&#8209;dd&nbsp;hh:mm:ss") | The date and time the post was most recently updated in CrowdTangle, which is most often via getting new scores from the platform. Time zone is UTC.
 videoLengthMS | int | The length of the video in milliseconds.
 liveVideoStatus | string ("live", "completed", "upcoming") | The status of the live video.
-newId | string ("account.id\|postExternalId") |  A new variable that contains the soon-to-be ID of the post. See [API Changes - Post IDs](https://help.crowdtangle.com/en/articles/4450296-api-changes-post-ids)
+
 
 ### <a name="statistics"></a>Statistics
 Two sets of metrics for a post: `actual` and `expected`. `actual` represents the actual metrics of the post, e.g., likeCount or commentCount. `expected` represents what that post's metrics were expected to be given that post's properties, as calculated by CrowdTangle. These metrics differ by `platform`. For instance, Facebook will include, "likeCount," "commentCount," and "shareCount" while Instagram includes "favoriteCount" and "commentCount." The full list is below. 
