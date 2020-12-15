@@ -104,8 +104,8 @@ The Response contains both a status code and a result. The status will always be
                     "pageAdminTopCountry": "US",
                     "verified": true
                 },
-                "newId": "11023|10159078346893919",
-                "id": 110173423951
+                "Id": "11023|10159078346893919",
+                "legacyid": 110173423951
             },
             {
                 "platformId": "10162931178_10157582304861179",
@@ -172,8 +172,8 @@ The Response contains both a status code and a result. The status will always be
                     "verified": true
                 },
                 "imageText": "2 the trees are about to show us how lovely it is to let things go tOBYMAC #SPEAKLIFE",
-                "newId": "20656|10157582304861179",
-                "id": 110181321374
+                "Id": "20656|10157582304861179",
+                "legacyid": 110181321374
             }
         ],
         "pagination": {
@@ -300,8 +300,8 @@ The response contains a status code and a result. The result is an array of post
                 },
                 "videoLengthMS": 307968,
                 "liveVideoStatus": "completed",
-                "newId": "19889|10154014482272526",
-                "id": 1686762829
+                "Id": "19889|10154014482272526",
+                "legacyid": 1686762829
             }
         ]
     }
