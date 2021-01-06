@@ -214,7 +214,7 @@ includeHistory | `null` (does not include) | `true` | Includes timestep data for
 
 Path Variable | Description
 ----------|-------------
-id | The CrowdTangle ID of the post which corresponds to the **id** property of the Post object and is represented in the [number]|[number] ID format. This is provided as a path variable in the URL.
+id | The CrowdTangle ID of the post which corresponds to the **id** property of the Post object and is represented in the [number]\|[number] ID format. This is provided as a path variable in the URL.
 
 #### Response
 
