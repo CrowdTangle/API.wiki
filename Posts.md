@@ -197,7 +197,7 @@ Please also note that the ID format for Facebook and Instagram are different. Fo
 
 Path Variable | Description 
 ----------|-------------
-id | The ID of the post on its platform. This is provided as a path variable in the URL. For Facebook and Instagram, requires the full [number]_[number] ID format.
+id | The ID of the post on its platform which corresponds to the **platformId** property of the Post object. This is provided as a path variable in the URL. For Facebook and Instagram, requires the full [number]_[number] ID format. While Account and Post IDs can be found in Facebook post URLs, Instagram does not expose the IDs in its post URLs. You can pull the necessary Instagram IDs from our API.
 
 #### Parameters
 
@@ -214,7 +214,7 @@ includeHistory | `null` (does not include) | `true` | Includes timestep data for
 
 Path Variable | Description
 ----------|-------------
-id | The CrowdTangle ID of the post. This is provided as a path variable in the URL.
+id | The CrowdTangle ID of the post which corresponds to the **id** property of the Post object and is represented in the [number]|[number] ID format. This is provided as a path variable in the URL.
 
 #### Response
 
