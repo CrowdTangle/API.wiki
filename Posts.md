@@ -187,7 +187,7 @@ The Response contains both a status code and a result. The status will always be
 
 Retrieves a specific post. There are two versions of this endpoint, depending upon what you need. Both return the same data. Please note that you must use a dashboard token that corresponds to the post platform - i.e. an Instagram token for Instagram posts, and a Facebook token for Facebook posts.
 
-Please also note that the ID format for Facebook and Instagram are different. For Instagram, it's `[post_id]_[page_id]`, while for Facebook, it's `[page_id]_[post_id]`.
+Please also note that the ID format for Facebook and Instagram are different. For Instagram, it's `[post_id]_[page_id]`, while for Facebook, it's `[page_id]_[post_id]`. While Page and Post IDs can be found in Facebook post URLs, Instagram does not expose the IDs in its URLs. You can pull the necessary Instagram IDs from our API.
 
 #### Endpoint - Platform ID
 
@@ -197,7 +197,7 @@ Please also note that the ID format for Facebook and Instagram are different. Fo
 
 Path Variable | Description 
 ----------|-------------
-id | The ID of the post on its platform which corresponds to the **platformId** property of the Post object. This is provided as a path variable in the URL. For Facebook and Instagram, requires the full [number]_[number] ID format. While Account and Post IDs can be found in Facebook post URLs, Instagram does not expose the IDs in its post URLs. You can pull the necessary Instagram IDs from our API.
+id | The ID of the post on its platform which corresponds to the **platformId** property of the Post object. This is provided as a path variable in the URL. For Facebook and Instagram, requires the full [number]_[number] ID format.
 
 #### Parameters
 
