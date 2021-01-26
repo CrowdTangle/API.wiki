@@ -14,6 +14,6 @@ pageAdminTopCountry | string | The [ISO country code](https://en.m.wikipedia.org
 platform | enum (facebook, instagram, reddit) | The platform on which the account exists.
 platformId | string | The platform's ID for the account. This is not shown for Facebook public users.
 profileImage | string | A URL pointing at the profile image.
-subscriberCount | int | The number of subscribers/likes/followers the account has.
+subscriberCount | int | The number of subscribers/likes/followers the account has. By default, the subscriberCount parameter will show page Followers (as of January 26, 2021). You can select either Page Likes or Followers in your Dashboard settings. [Learn more here.](https://help.crowdtangle.com/en/articles/4797890-faq-measuring-followers)
 url | string | A link to the account on its platform.
 verified | boolean | Whether or not the account is verified by the platform, if supported by the platform. If not supported, will return false.
