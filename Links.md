@@ -1,6 +1,6 @@
 ## GET /links
 
-Retrieve a set of posts matching a certain link. This will return up to 1000 posts. 
+Retrieve a set of posts matching a certain link. This will return up to 1000 posts. This endpoint only pulls data from CrowdTangle. To access interaction metrics across the entirety of Facebook, [use this Graph API endpoint.](https://developers.facebook.com/docs/graph-api/reference/v10.0/url)
 
 #### Endpoint 
 
