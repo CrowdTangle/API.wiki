@@ -14,7 +14,7 @@ Parameter | Default | Options | Description
 ----------|---------|---------|-------------
 count | 100 | 1 - 1000 | The number of posts to return.
 endDate | now | - | The latest date at which a post could be posted. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd”.
-includeHistory | `null` (does not include) | `true` | Includes timestep data for growth of each post returned.
+includeHistory | `null` (does not include) | `true` | Includes timestep data for growth of each post returned. Note that we will not have time-series data for posts that were created after the account was added to CrowdTangle.
 link | `null` | - | The link to query by. Required.
 includeSummary | `false` | `true`, `false` | Adds a "summary" section with AccountStatistics for each platform that has posted this link. It will look beyond the count requested to summarize across the time searched. Requires a value for startDate.
 offset | 0 | >= 0 | The number of posts to offset (generally used for pagination). Pagination links will also be provided in the response.
