@@ -14,7 +14,7 @@ accounts | `null` (any account in the List or Dashboard) | a string correspondin
 brandedContent | `no_filter` e.g. all| `as_publisher`, `as_marketer`, `exclude`, `no_filter` | Limits to or excludes posts that have been marked as Branded Content, either as Publisher or Marketer.
 count | `10` | `1-100` | The number of posts to return.
 endDate | now | - | The latest date at which a post could be posted. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00).
-includeHistory | `null` (does not include) | `true` | Includes timestep data for growth of each post returned.
+includeHistory | `null` (does not include) | `true` | Includes timestep data for growth of each post returned. Note that we will not have time-series data for posts that were created after the account was added to CrowdTangle.
 language | `null` (all languages) | [2-character Locale code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) | Exceptions: Some languages require more than two characters: Chinese (Simplified) is zh-CN and Chinese (Traditional) is zh-TW.
 listIds | `null` (i.e posts from all Lists, not including saved searches or saved posts lists, in the Dashboard) | - | The IDs of lists or saved searches to retrieve. These can be separated by commas to include multiple lists.
 minInteractions | `0` | `> 0` | If set, will exclude posts with total interactions below this threshold.
