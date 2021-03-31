@@ -26,7 +26,7 @@ and | `null` | - | Post search is split into OR, AND and NOT chunks. This is the
 brandedContent | `no_filter` e.g. all| `as_publisher`, `as_marketer`, `exclude`, `no_filter` | Limits to or excludes posts that have been marked as Branded Content, either as Publisher or Marketer.
 count | `10` | `1-100` | The number of posts to return.
 endDate | now | - | The latest date at which a post could be posted. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00).
-includeHistory | `null` (does not include) | `true` | Includes timestep data for growth of each post returned.
+includeHistory | `null` (does not include) | `true` | Includes timestep data for growth of each post returned. Note that we will not have time-series data for posts that were created after the account was added to CrowdTangle.
 inAccountIds | null | - |A comma-separated list of the IDs of accounts to search within. 
 inListIds | null | - | A comma-separated list of the IDs of lists to search within. 
 language | null (all languages)| [2-character Locale code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) | Exceptions: Some languages require more than two characters: Chinese (Simplified) is zh-CN and Chinese (Traditional) is zh-TW.
