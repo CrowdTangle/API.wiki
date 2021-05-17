@@ -28,7 +28,7 @@ count | `10` | `1-100` | The number of posts to return.
 endDate | now | - | The latest date at which a post could be posted. Time zone is UTC. Format is “yyyy-mm-ddThh:mm:ss” or “yyyy-mm-dd” (defaults to time 00:00:00).
 includeHistory | `null` (does not include) | `true` | Includes timestep data for growth of each post returned. Note that we will not have time-series data for posts that were created after the account was added to CrowdTangle.
 inAccountIds | null | - |A comma-separated list of the IDs of accounts to search within. 
-includeSummary | false | true, false | Adds a "summary" section with AccountStatistics for each platform that matches your search. It will look beyond the count requested to summarize across the time searched. Requires a value for startDate.
+includeSummary | false | true, false | Adds a "summary" section with AccountStatistics for each platform that matches your search. It will look beyond the count requested to summarize across the time searched. When includeSummary is specified, either startDate or timeframe is required.
 inListIds | null | - | A comma-separated list of the IDs of lists to search within. 
 language | null (all languages)| [2-character Locale code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) | Exceptions: Some languages require more than two characters: Chinese (Simplified) is zh-CN and Chinese (Traditional) is zh-TW.
 minInteractions | `0` | `> 0` | If set, will exclude posts with total interactions below this threshold.
