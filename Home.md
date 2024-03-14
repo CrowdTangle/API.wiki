@@ -1,3 +1,8 @@
+### Important Update to the CrowdTangle API
+CrowdTangle will no longer be available after August 14, 2024. [Learn More](https://help.crowdtangle.com/en/articles/9014544).
+
+The responses from all API endpoints will include a new field `deprecation_notice` and an additional HTTP Header `X-CrowdTangle-Deprecation-Notice`. 
+
 ### Getting Started
 
 Welcome to the CrowdTangle API! You can use the CrowdTangle API to access posts, the leaderboard and the link-checker. Please contact your CrowdTangle representative for access. If you have access to the API, you can locate your API token via your dashboard under Settings > API Access. 
